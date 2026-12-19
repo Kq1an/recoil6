@@ -1,0 +1,3385 @@
+{
+ "416-C Carbine": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/416-C_Carbine (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox (read twice) lists suppressor/compensator/muzzle brake/extended barrel but omitted flash hider; the wiki Flash Hider page lists 416-C Carbine (GSG 9) so flash hider is included. Grip list conflicted between reads (vertical only vs H/V/A); Y7S3 added angled grip (Jager); horizontal per Y9S1 rule. Guide doc: Jager runs Extended Barrel + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "417": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C",
+   "TELESCOPIC A",
+   "TELESCOPIC B"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/417 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Flash hider removed from DMRs in Y7S3 (417: Twitch/Lion/Sens). Angled grip added Y7S3; wiki infobox still lists vertical only (stale). Guide doc: all 4 operators run Muzzle Brake + Angled, Lion also Laser. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "552 Commando": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/552_Commando (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox: all five muzzle options, H/V/A grips, laser. Y7S3 added extended barrel (IQ). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "556xi": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/556xi (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: MB/FH/Comp/Supp, H/V/A, laser; guide doc: Compensator + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "6P41": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/6P41 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added compensator, muzzle brake, angled grip (Fuze, Finka). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "9mm C1": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/9mm_C1 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox lists all five muzzle + H/V/A grips + laser, but the same page's text says it cannot equip vertical grip (stale); Y7S3 added compensator, muzzle brake, flash hider, vertical grip to C1 (Frost). Angled grip only seen in wiki infobox. Guide doc: Frost runs Extended Barrel + Horizontal. Default attachments NOT determined (unknown)."
+ },
+ "9x19VSN": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/9%C3%9719VSN (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added extended barrel. Guide doc: Compensator + Vertical (Kapkan, Tachanka, Azami). Default attachments NOT determined (unknown)."
+ },
+ "ACS12": {
+  "barrels": [],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No barrel slot (guide doc: Muzzle N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/ACS12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox has no muzzle slot; guide doc Muzzle N/A, Vertical grip. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "AK-12": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/AK-12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox (no extended barrel); guide doc Flash Hider + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "AK-74M": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/AK-74 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes"
+  ],
+  "notes": "Wiki 'AK-74' page Siege list: MB/FH/Comp/Supp, H/V/A grips, laser (page also has an older Extraction block). Compensator/MB/FH navbox pages list AK-74M; Y11S2 notes: Nomad's AK-74M got all three grips (H/V/A), matching Deimos. Guide doc: Compensator + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "ALDA 5.56": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Vertical grip is side-mounted",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/ALDA_5.56 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox lists horizontal+vertical grips only (no angled); guide doc: Flash Hider + Horizontal. Default attachments NOT determined (unknown)."
+ },
+ "AR-15.50": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C",
+   "TELESCOPIC A",
+   "TELESCOPIC B"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/AR-15.50 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes"
+  ],
+  "notes": "Muzzle brake is Maverick-only and was removed from Tubarao's AR-15.50 in Y11S3 (Ubisoft Y11S3 notes); suppressor for Tubarao. Guide doc: Maverick Muzzle Brake+Vertical, Tubarao Suppressor+Vertical. Telescopic is Maverick-only. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "AR33": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/AR33 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Flash Hider + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "ARX200": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/ARX200 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added vertical/angled grip + laser. Guide doc: Flash Hider + Angled. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "AUG A2": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Built-in foregrip, no grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/AUG (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox: MB/FH/Comp/Supp + laser, no grips. Y7S3 added muzzle brake (IQ, Wamai). Guide doc: Flash Hider, Grip N/A, underbarrel shown None. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "AUG A3": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/AUG_Para (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki 'AUG Para' page mixes A2/A3 variants; its Siege list: all five muzzle, H/V/A, laser. Extended-barrel/compensator/MB/FH navboxes list AUG A3. Guide doc (Kaid): Extended Barrel + Vertical. Wiki also says A3 has underbarrel rail instead of built-in foregrip. Default attachments NOT determined (unknown)."
+ },
+ "BOSG.12.2": {
+  "barrels": [],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No barrel slot",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/BOSG.12.2 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Sight/Grip/Under Barrel only; guide doc Muzzle N/A, Angled grip, Laser (Dokkaebi). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "C7E": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/C7E (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Flash Hider + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "C8-SFW": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Built-in under-barrel shotgun (permanent); no grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/C8-SFW (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: all five muzzle options, no grip (built-in under-barrel shotgun), 'Laser' listed under Under Barrel (guide doc shows Underbarrel None for Buck; laser use on this weapon not confirmed in game). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "CAMRS": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C",
+   "TELESCOPIC A",
+   "TELESCOPIC B"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Buck's CAMRS has a built-in under-barrel shotgun (no grip; guide doc Grip N/A); Brava's CAMRS has grips (wiki: Brava-only)",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/L1A1 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox (L1A1 page): Muzzle Brake + Suppressor, H/V/A grips (Brava only), laser. Flash hider removed from DMRs Y7S3 (Buck). Laser/grips likely absent on Buck's variant. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "Commando 9": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Commando_9 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox muzzle list (five), H/V/A, laser; sights from a wiki blog (RD/Holo/Reflex). Guide doc: Extended Barrel + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "CSRX 300": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [],
+  "sights": [],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Built-in variable scope (3.5x / 8x since Y11S3); no attachments can be equipped",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/CSRX_300 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes",
+   "https://rainbowsix.fandom.com/wiki/CSRX_300 (via search summary)"
+  ],
+  "notes": "Wiki: only weapon that cannot equip any attachments (Kali's under-barrel LV Explosive Lance is fixed gadget). Scope zoom 3.5x/8x per Y11S3 notes. Default attachments NOT determined (unknown)."
+ },
+ "DP27": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [],
+  "sights": [
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "REFLEX D"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No barrel/grip/underbarrel slots; optic only (unique Reflex D)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/DP27 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki: DP27 cannot customize attachments except the unique optic; guide doc: Muzzle/Grip/Underbarrel all N/A. Default attachments NOT determined (unknown)."
+ },
+ "F2": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/FAMAS (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes",
+   "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/5fWCjoCU8toUJiBdMSj0UA/y11s1-designers-notes"
+  ],
+  "notes": "F2 wiki infobox not read. Grips added Y11S1 (V/A/H, Ubisoft Y11S1 notes). Flash Hider (GIGN list), Muzzle Brake, Compensator, Extended Barrel navboxes list F2; Y7S3 added extended barrel (Twitch); guide doc: Flash Hider + Vertical. Suppressor only inferred (F2 not on wiki suppressor-incompatibility list). Laser inferred from Y7S3 'lasers for all weapons'. Wiki claims a 'Learning Area' F2 setup of Red Dot/Flash Hider/Vertical Grip (not the loadout screen; not used as default). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "F90": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/F90 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added angled grip (Gridlock). Guide doc: Flash Hider + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "FMG-9": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/FMG-9 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; magnified scopes Nokk-only. Y7S3 added compensator, muzzle brake, extended barrel. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "FO-12": {
+  "barrels": [
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/FO-12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Suppressor + Extended Barrel only; guide doc Extended Barrel + Vertical (Ela). Default attachments NOT determined (unknown)."
+ },
+ "G36C": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/G36C (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added extended barrel (Ash, Iana). Wiki text claims old default Reflex/Vertical/Compensator (stale, not used). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "G8A1": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Vertical grip is side-mounted",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/HK21 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Compensator (guide doc IQ/Amaru + wiki navbox), Muzzle Brake (Y7S3), Flash Hider (wiki Flash Hider page, GSG 9 list). Suppressor: G8A1 is NOT on the wiki suppressor-incompatibility list (only M249, M249 SAW, DP27 are) but no positive confirmation. Angled grip per wiki (patch 4.3.0); guide doc: Vertical (IQ), Horizontal (Amaru). Laser added Y7S3 (IQ) despite older wiki incompatibility list. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "ITA12L": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "medium",
+  "sources": [
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Laser (Jackal). Pump shotgun; suppressor incompatible per wiki. Default attachments NOT determined (unknown)."
+ },
+ "K1A": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/K1A (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added extended barrel (Vigil). Guide doc: Extended Barrel + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "L85A2": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/L85A2 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added angled grip (Sledge, Thatcher). Guide doc: Suppressor (Sledge), Flash Hider (Thatcher), Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "LMG-E": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/LMG-E (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox (muzzle/grips/laser; sight list missing from snippet). Y7S3 added angled grip (Zofia). Guide doc: Compensator + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "M1014": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M1014 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Laser. Wiki: suppressor incompatible. Default attachments NOT determined (unknown)."
+ },
+ "M12": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox muzzle list (five); Y7S3 added compensator (Caveira). Guide doc: Extended Barrel, Grip N/A. Default attachments NOT determined (unknown)."
+ },
+ "M249": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": "compensator",
+   "grip": "vertical_grip",
+   "underbarrel": "none",
+   "sight": "RED DOT B"
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M249 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes",
+   "C:\\R6RecoilBot\\loadout_screenshots\\Attackers\\01_Striker\\Striker__M249__ITA12S.png"
+  ],
+  "notes": "Wiki Siege list: Flash Hider, Compensator (+ MB added Y7S3), H/V/A grips (angled added Y7S3), laser; no suppressor (wiki LMG incompatibility). Defaults from the Striker loadout screenshot. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes)."
+ },
+ "M249 SAW": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M249 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Y7S3 added compensator, muzzle brake, angled grip (Gridlock); guide doc: Flash Hider + Vertical. No direct Siege infobox read (search returned Mobile data). Suppressor incompatible per wiki. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "M4": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": "flash_hider",
+   "grip": "vertical_grip",
+   "underbarrel": "laser",
+   "sight": "HOLO A"
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M4 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "C:\\R6RecoilBot\\loadout_screenshots\\Attackers\\01_Striker\\Striker__M4__ITA12S.png / Striker__M4__5.7_USG.png"
+  ],
+  "notes": "Wiki infobox: all five muzzle options, H/V/A grips, laser. Default = what the Striker loadout screenshot shows equipped (HOLO A, FLASH HIDER, VERTICAL GRIP, LASER). Unclear if LASER is a true default or the saved choice (the same profile shows LASER on ITA12S but not on M249/SR-25). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes)."
+ },
+ "M590A1": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M500 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Laser (Sledge, Thatcher, Deimos). Wiki: suppressor incompatible. Default attachments NOT determined (unknown)."
+ },
+ "M762": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M762 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox (Siege section: MB/FH/Comp/Supp, H/V/A, laser). Guide doc Flash Hider + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "M870": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/M870 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Underbarrel None for all 4 operators (laser not shown); laser availability only inferred from Y7S3 'lasers for all weapons'. Guide doc recommends Iron Sight. Default attachments NOT determined (unknown)."
+ },
+ "MBZ-19": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "SIGHT"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot",
+  "confidence": "high",
+  "sources": [
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes"
+  ],
+  "notes": "Ubisoft Y11S4 designer's notes 'Available Attachments': Optics Iron sight/Sight; Grips N/A; Muzzle None, Muzzle Brake, Compensator, Flash Hider, Suppressor, Extended Barrel; Under Barrel None, Laser. Guide doc: Flash Hider. Sight variant names not stated by Ubisoft; letter variants are the generic class list. Default attachments NOT determined (unknown)."
+ },
+ "Mk 14 EBR": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C",
+   "TELESCOPIC A",
+   "TELESCOPIC B"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Mk_14_EBR (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes"
+  ],
+  "notes": "Muzzle brake is Dokkaebi-only: removed from Aruni's MK14 in Y11S3. Flash hider removed from DMRs Y7S3 (Dokkaebi). Telescopic Dokkaebi-only. Guide doc: Dokkaebi MB+Angled, Aruni Suppressor+Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "MP5": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/MP5 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added compensator, extended barrel, angled grip (Doc, Rook, Melusi). Guide doc: Compensator + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "MP5K": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/MP5K (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki: MP5K cannot equip a grip; muzzle list same as MP5; Y7S3 added extended barrel (Mute, Wamai). Default attachments NOT determined (unknown)."
+ },
+ "MP5SD": {
+  "barrels": [],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Integral suppressor, no muzzle slot",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/MP5SD (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki: integral suppressor, no muzzle attachments, vertical+angled grips, laser; horizontal per Y9S1 rule; guide doc: Muzzle N/A, Vertical. Default attachments NOT determined (unknown)."
+ },
+ "MP7": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/MP7 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox: five muzzle options, no grip; magnified Zero-only. Y7S3 added extended barrel (Zero, Bandit). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "MPX": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/MPX (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added extended barrel. Guide doc: Compensator + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "Mx4 Storm": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Mx4_Storm (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Compensator + Vertical (Alibi). Default attachments NOT determined (unknown)."
+ },
+ "OTs-03": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Built-in flip sight (wiki: irremovable)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/OTs-03 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox: Muzzle Brake + Suppressor, H/V/A, laser. Y7S3: flash hider removed; vertical/angled grip and laser added (Glaz). Guide doc: Muzzle Brake + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "P10 RONI": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/P10_RONI (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Compensator + Vertical (Mozzie, Aruni). Default attachments NOT determined (unknown)."
+ },
+ "P90": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot (guide doc Grip N/A)",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/P90 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox: five muzzle options, laser, no grip. Y7S3 added compensator (Doc, Rook). Default attachments NOT determined (unknown)."
+ },
+ "PARA-308": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/PARA-308 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Extended Barrel + Angled/Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "PCX-33": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/PCX-33 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Extended Barrel + Vertical (Skopos). Default attachments NOT determined (unknown)."
+ },
+ "PDW9": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/PDW9 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added extended barrel. Guide doc Extended Barrel + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "PMR90A2": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C",
+   "TELESCOPIC A",
+   "TELESCOPIC B"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/PMR90A2 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Muzzle Brake + Suppressor, H/V/A, laser. Guide doc confirms MB/Suppressor, Vertical/Angled. Telescopic by Y9S1 rule (every attacking DMR), not shown on wiki. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "POF9": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/POF-9 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc Flash Hider + Vertical (Sens). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "R4-C": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": "flash_hider",
+   "grip": "vertical_grip",
+   "underbarrel": "none",
+   "sight": "HOLO A"
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/R4-C (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes",
+   "User statement (R4-C loadout screen reads HOLO A / FLASH HIDER / VERTICAL GRIP)"
+  ],
+  "notes": "Wiki infobox: suppressor/FH/comp/MB/ext, angled+vertical (+horizontal per Y9S1), laser. Y7S3 added angled grip (Ash). Default barrel/grip/sight as stated by the user for the R4-C loadout screen; underbarrel taken as none (not listed). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes)."
+ },
+ "SASG-12": {
+  "barrels": [
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SASG-12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Suppressor (slot called Barrel), Vertical/Angled grips, laser; guide doc: Muzzle None/Suppressor, Vertical/Angled (Finka laser). Default attachments NOT determined (unknown)."
+ },
+ "SC3000K": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SC3000K (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox muzzle list (five); grips inferred from slot existence + guide doc Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "Scorpion EVO 3 A1": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Scorpion_EVO_3_A1 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: no extended barrel (not in extended-barrel navbox); guide doc Compensator + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "SG-CQB": {
+  "barrels": [],
+  "grips": [
+   "vertical_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle slot",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SG-CQB (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Horizontal + Vertical grips, laser, no muzzle; guide doc: Muzzle N/A, Horizontal grip (all 5 operators), laser on some. Default attachments NOT determined (unknown)."
+ },
+ "SIX12": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SIX12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Laser (Ying); wiki: suppressor incompatible. Default attachments NOT determined (unknown)."
+ },
+ "SIX12 SD": {
+  "barrels": [],
+  "grips": null,
+  "underbarrels": null,
+  "sights": null,
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "Integral suppressor",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SIX12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki: integrally suppressed SIX12 variant, 'lacks attachments'; no per-slot list found, not in guide doc. Grips/underbarrels/sights not verified (null). Default attachments NOT determined (unknown)."
+ },
+ "SPAS-12": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "medium",
+  "sources": [
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Laser (Oryx). Default attachments NOT determined (unknown)."
+ },
+ "SPAS-15": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "low",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SPAS-15 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Underbarrel None for both operators; wiki lists only an under-barrel slot (older REACT data); laser from Y7S3 'all weapons' statement only. Default attachments NOT determined (unknown)."
+ },
+ "Spear .308": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Spear_.308 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added angled grip and extended barrel. Guide doc: Flash Hider (Finka), Extended (Thunderbird), Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "SR-25": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C",
+   "TELESCOPIC A",
+   "TELESCOPIC B"
+  ],
+  "default": {
+   "barrel": "muzzle_brake",
+   "grip": "vertical_grip",
+   "underbarrel": "none",
+   "sight": "TELESCOPIC B"
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SR-25 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes",
+   "C:\\R6RecoilBot\\loadout_screenshots\\Attackers\\01_Striker\\Striker__SR-25__ITA12S.png"
+  ],
+  "notes": "Flash hider removed from DMRs Y7S3 (Blackbeard, Flores) although old wiki page still lists it; angled grip added Y7S3. Default = Striker loadout screenshot (TELESCOPIC B, MUZZLE BRAKE, VERTICAL GRIP, no laser). Guide doc: Muzzle Brake everywhere. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes)."
+ },
+ "Super 90": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No muzzle/grip slots",
+  "confidence": "low",
+  "sources": [
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Guide doc: Muzzle N/A, Grip N/A, Underbarrel None (Frost, Melusi); laser only inferred from Y7S3 'all weapons'. Not directly read on wiki. Default attachments NOT determined (unknown)."
+ },
+ "SuperNova": {
+  "barrels": [
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "No grip slot",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/SuperNova (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Sight, Barrel=Suppressor, Under Barrel=Laser; guide doc: Muzzle None/Suppressor, Grip N/A. Default attachments NOT determined (unknown)."
+ },
+ "T-5 SMG": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/T-5_SMG (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added extended barrel, vertical+angled grip. Guide doc Compensator + Vertical/Horizontal. Default attachments NOT determined (unknown)."
+ },
+ "T-95 LSW": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/T-95_LSW (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox; guide doc: Flash Hider + Horizontal (Ying) / Vertical (Flores). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "TCSG12": {
+  "barrels": [
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/TCSG12 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox: Suppressor only; H/V/A; laser. Guide doc Suppressor + Vertical. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "Type-89": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Type_89-F (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki infobox (page mixes Siege/Mobile/Extraction); guide doc Flash Hider + Angled (Hibana). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "UMP45": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/UMP (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki UMP page infobox; guide doc Extended Barrel/Suppressor + Vertical. Default attachments NOT determined (unknown)."
+ },
+ "UZK50Gi": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Uzi (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki Uzi page infobox (sight line cut off in snippet); guide doc Extended Barrel + Vertical (Thorn). Default attachments NOT determined (unknown)."
+ },
+ "V308": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/V308 (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)"
+  ],
+  "notes": "Wiki: cannot take extended barrel; MB/FH/Comp/Supp, H/V/A, laser. Guide doc Flash Hider + Vertical (Lion). Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Default attachments NOT determined (unknown)."
+ },
+ "Vector .45 ACP": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://rainbowsix.fandom.com/wiki/Vector_.45_ACP (read only via search-result summaries; direct fetch blocked HTTP 402)",
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-pre-season-designers-notes"
+  ],
+  "notes": "Wiki infobox; Y7S3 added angled grip. Guide doc Compensator + Vertical/Angled. Default attachments NOT determined (unknown)."
+ },
+ "XK23": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "IRON SIGHT",
+   "RED DOT A",
+   "RED DOT B",
+   "RED DOT C",
+   "HOLO A",
+   "HOLO B",
+   "HOLO C",
+   "HOLO D",
+   "REFLEX A",
+   "REFLEX B",
+   "REFLEX C",
+   "MAGNIFIED A",
+   "MAGNIFIED B",
+   "MAGNIFIED C"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://docs.google.com/document/d/1rJ2iVGN6QAK17QpUJYsuTpt-_l5S6LfXGBv7XoL1V6w (community 'R6 Attachment Guide', Y11S4, per-operator loadouts incl. N/A markers)",
+   "https://rainbowsix.fandom.com/wiki/Flash_Hider (+ Muzzle_Brake, Compensator, Extended_Barrel, Suppressor, Vertical_Grip, Angled_Grip, Laser_Sight pages: per-attachment weapon lists/incompatibility lists, read via search summaries)",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes"
+  ],
+  "notes": "Ubisoft Y11S2 designer's notes 'Available Attachments': Optics Iron sight/Sight/Magnified Sights; Grips Vertical/Angled/Horizontal; Muzzle None, MB, Comp, FH, Supp, Extended; Under Barrel None, Laser. Guide doc: Ext/Supp/Comp. Sights are class-level lists (wiki letter variants); magnified/telescopic availability is per operator/side (Y9S1, Y10S4 notes). Sight variant names not stated by Ubisoft; letter variants are the generic class list. Default attachments NOT determined (unknown)."
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "generated": "2026-12-17",
+  "game_version_checked": "Y11S4 (designer's notes dated 2026-11-17); no attachment effect change found after Y9S1 in any Ubisoft note read",
+  "vocabulary": {
+    "barrel": ["flash_hider", "compensator", "muzzle_brake", "suppressor", "extended_barrel"],
+    "grip": ["vertical_grip", "angled_grip", "horizontal_grip"],
+    "underbarrel": ["laser"],
+    "sight": "not needed",
+    "notes": "Ubisoft calls the barrel slot 'Muzzle' in recent designer notes (None, Muzzle Brake, Compensator, Flash Hider, Suppressor, Extended Barrel). No shotgun- or pistol-specific barrel variants were found: every class uses the same five names. Since Y9S1 (26 Feb 2024) the old 'None' grip choice on weapons that have a grip slot became the Horizontal Grip. The wiki also has a 'Tactical Grip' page but I found no evidence it exists in live Siege (looks like an Extraction/other-game item), so it is not in the vocabulary."
+  },
+  "effects": {
+    "barrel.none": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "first_shot_vertical": 1.0,
+      "other": "Baseline. No muzzle device.",
+      "applies_to": "all weapons",
+      "confidence": "high",
+      "sources": [],
+      "quote_or_evidence": "Baseline by definition."
+    },
+    "barrel.flash_hider": {
+      "vertical": 0.8,
+      "horizontal": 1.0,
+      "first_shot_vertical": 0.8,
+      "other": "Reduces vertical recoil (speed and strength of the climb) on every shot. Also removes muzzle flash. Y6S2 (6.2.0, 14 Jun 2021) rework: now vertical only; the old re-centering-time and horizontal-recoil effects were removed. Ubisoft never published a number for the flash hider; 0.80 is the community-maintained figure. One fan site (R6Arsenal) claims it 'mildly increases horizontal recoil' - that is NOT in any Ubisoft note and is not modelled. Pre-rework (before Jun 2021) community figures were roughly -12.7% first shot / -15.75% vertical overall, which fits a ~15-20% range. Removed from DMRs in Y7S3 (availability only).",
+      "applies_to": "all weapons that can equip it (assumed same multiplier everywhere; Ubisoft does not say otherwise)",
+      "confidence": "medium",
+      "sources": [
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json",
+        "https://liquipedia.net/rainbowsix/6.2.0_Patch",
+        "https://www.ubisoft.com/it-it/game/rainbow-six/siege/news-updates/76KxHcLFOo2PdhSS4t1HmZ/y6s2-preseason-designers-notes",
+        "https://www.pcgamesn.com/rainbow-six-siege/north-star-changes-y6s2",
+        "https://senseos.gg/guides/rainbow-six-siege/attachments/",
+        "https://sites.google.com/view/r6arsenal/attachments/barrels/flash-hider"
+      ],
+      "quote_or_evidence": "Ubisoft Y6S2 notes: reduces speed and intensity of vertical recoil (no number). hanslhansl attachment_overview.json (updated through Y11S3.3 workbook, file unchanged in its numbers since Mar 2024): flash hider vertical recoil reduction 0.2. SenseOS guide (checked vs Y11S3) gives no number."
+    },
+    "barrel.compensator": {
+      "vertical": 1.0,
+      "horizontal": 0.65,
+      "first_shot_vertical": 1.0,
+      "other": "Reduces horizontal recoil only (speed and strength of the side-to-side wobble); no vertical benefit. Official number: 35% reduction since Y8S1 (20 Feb 2023), was 15% from the Y6S2 rework until then. CONFLICT: the community dataset hanslhansl lists 40% (0.60). No Ubisoft note found that raises it to 40%, so 0.65 is used as the main value and 0.60 is the alternative.",
+      "alt_values": {"horizontal": 0.6, "why": "hanslhansl attachment_overview.json says 0.4 reduction; no Ubisoft source found"},
+      "applies_to": "all weapons that can equip it (Ubisoft lists it under 'Base Stats' and does not say per-weapon)",
+      "confidence": "medium",
+      "sources": [
+        "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2fOZy6mrCdlSuGhNFSYrK9/y8s1-designers-notes",
+        "https://senseos.gg/guides/rainbow-six-siege/attachments/",
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json",
+        "https://liquipedia.net/rainbowsix/6.2.0_Patch"
+      ],
+      "quote_or_evidence": "Ubisoft Y8S1 designer's notes, Weapon Balance: Compensator horizontal recoil 'Reduction of 35% (from 15%)'. hanslhansl: 'compensator horizontal recoil reduction 0.4'."
+    },
+    "barrel.muzzle_brake": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "first_shot_vertical": 0.5,
+      "other": "Reduces the kick of the FIRST shot by 50% (Y8S1, was 45%). Both Ubisoft and the community dataset agree on 50%. Older wiki text (pre-Y8S1) says it also cut re-centering time by 45%, and PCGamesN (Y6S2) says it keeps helping the view re-centre faster; no current number for the re-centering part is published, so only the first-shot part is modelled. No effect on shots 2+. Removed from Mk 14 EBR and AR-15.50 in Y11S3 (availability only).",
+      "applies_to": "all weapons that can equip it (Ubisoft: 'already more balanced on DMRs' but one base stat)",
+      "confidence": "high for first-shot 50%; low for any re-centering effect",
+      "sources": [
+        "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2fOZy6mrCdlSuGhNFSYrK9/y8s1-designers-notes",
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json",
+        "https://senseos.gg/guides/rainbow-six-siege/attachments/",
+        "https://www.pcgamesn.com/rainbow-six-siege/north-star-changes-y6s2",
+        "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes"
+      ],
+      "quote_or_evidence": "Ubisoft Y8S1: Muzzle Brake first shot kick 'Reduction of 50% (from 45%)'. hanslhansl: muzzle break first shot recoil reduction 0.5."
+    },
+    "barrel.suppressor": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "first_shot_vertical": 1.0,
+      "other": "No recoil effect at all (Ubisoft Y7S3: chosen precisely because it gives no recoil mitigation). Lowers sound, removes bullet trail and the hit-direction indicator. Damage penalty history: 12.5% on TCSG12/ACS12 (Y5S3.3), 15% on all primaries except spread shotguns (Y6S3), removed in Y7S3 (22 Aug 2022) so it now costs no damage.",
+      "applies_to": "all weapons",
+      "confidence": "high",
+      "sources": [
+        "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-preseason-designers-notes",
+        "https://senseos.gg/guides/rainbow-six-siege/attachments/",
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json"
+      ],
+      "quote_or_evidence": "Ubisoft Y7S3: 'impactful decision because of the lack of recoil mitigation'; damage reduction removed."
+    },
+    "barrel.extended_barrel": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "first_shot_vertical": 1.0,
+      "other": "No recoil effect (wiki: 'no discernable effect on recoil'; SenseOS: none). Gives a damage bonus and less damage drop-off. Bonus history: 15% (Y7S4.2, Jan 2023), 12% (Y8S1.2, Mar 2023, Ubisoft), community dataset now uses 10%. Using it costs you the recoil muzzle device, which is the real recoil 'effect' in a loadout comparison. One wiki page (FO-12) says the extended barrel 'offsets' its recoil but that contradicts the general page and Ubisoft; ignored.",
+      "applies_to": "all weapons that can equip it",
+      "confidence": "high (no recoil effect)",
+      "sources": [
+        "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3CaOcX8mO9qYfRGU9AMN0a/y8s12-designers-notes",
+        "https://senseos.gg/guides/rainbow-six-siege/attachments/",
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json"
+      ],
+      "quote_or_evidence": "Ubisoft Y8S1.2: extended barrel damage bonus 'Reduced to 12% (from 15%)'. SenseOS: 'No recoil effect'."
+    },
+    "grip.none": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "other": "Baseline. NOTE: since Y9S1 the 'no grip' option on weapons that have a grip slot is the Horizontal Grip (+5% movement speed, no recoil change) - recoil-wise identical to no grip.",
+      "applies_to": "all weapons",
+      "confidence": "high",
+      "sources": ["https://ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes"],
+      "quote_or_evidence": "Ubisoft Y9S1: 'None' grip option is now the Horizontal Grip, +5% movement speed."
+    },
+    "grip.vertical_grip": {
+      "vertical": 0.8,
+      "horizontal": 1.0,
+      "other": "Ubisoft wording: '+20% vertical recoil control' (was +25% before Y9S1, 26 Feb 2024). The community dataset phrases it as 'reduces vertical recoil by 20%'. Whether Ubisoft's '+20% control' is a x0.80 multiplier or x(1/1.2)=0.833 is not documented; 0.80 is used. Does not touch horizontal recoil. Older, unreliable figures (5%, 'more than flash hider') are pre-rework or from a guide Steam later removed.",
+      "alt_values": {"vertical": 0.833, "why": "if '+20% control' means divide by 1.2"},
+      "applies_to": "all weapons that have a grip slot",
+      "confidence": "medium",
+      "sources": [
+        "https://ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes",
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json",
+        "https://senseos.gg/guides/rainbow-six-siege/attachments/"
+      ],
+      "quote_or_evidence": "Ubisoft Y9S1: Vertical Grip vertical recoil control bonus 'reduced from +25% to +20%'. hanslhansl: vertical grip vertical recoil reduction 0.2."
+    },
+    "grip.angled_grip": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "other": "No recoil effect. Since Y9S1: +20% weapon reload speed (previously an ADS-speed bonus, removed).",
+      "applies_to": "all weapons that have a grip slot",
+      "confidence": "high",
+      "sources": ["https://ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes"],
+      "quote_or_evidence": "Ubisoft Y9S1: Angled Grip removed ADS speed bonus, added +20% weapon reload speed."
+    },
+    "grip.horizontal_grip": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "other": "No recoil effect. +5% movement speed (primary weapon moves at handgun speed); replaced the old 'None' grip choice in Y9S1.",
+      "applies_to": "all weapons that have a grip slot",
+      "confidence": "high",
+      "sources": ["https://ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes"],
+      "quote_or_evidence": "Ubisoft Y9S1: Horizontal Grip adds +5% movement speed."
+    },
+    "underbarrel.none": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "other": "Baseline.",
+      "applies_to": "all weapons",
+      "confidence": "high",
+      "sources": [],
+      "quote_or_evidence": "Baseline by definition."
+    },
+    "underbarrel.laser": {
+      "vertical": 1.0,
+      "horizontal": 1.0,
+      "other": "No recoil effect. Since Y9S1: +10% ADS speed; the old hip-fire spread bonus was removed. Reveals the player's position. Note: hip-fire spread is not recoil, so it does not matter for this tool's per-shot kick.",
+      "applies_to": "all weapons that can equip it (almost every weapon since Y6S3; Gonne-6 cannot)",
+      "confidence": "high",
+      "sources": [
+        "https://ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes",
+        "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/attachment_overview.json"
+      ],
+      "quote_or_evidence": "Ubisoft Y9S1: Laser removed hip fire bonus, added +10% ADS speed."
+    }
+  },
+  "per_weapon_overrides": [],
+  "history": [
+    {"when": "Y1-Y6S1", "what": "Old barrel system. Community numbers: flash hider -12.7% first shot / -15.75% vertical, also affected horizontal and centering; compensator ~+17.75% stability; muzzle brake -45% first shot and -45% centering time. Unofficial wiki/guide numbers.", "source": "https://gamerant.com/rainbow-six-siege-attachments-explained/"},
+    {"when": "Y6S2 / 6.2.0, 2021-06-14", "what": "Barrel rework. Flash hider now vertical only; compensator now horizontal only (15%). Descriptions fixed in 6.2.1.", "source": "https://liquipedia.net/rainbowsix/6.2.0_Patch"},
+    {"when": "Y6S3, Aug 2021", "what": "Suppressor 15% damage cut on all primaries except spread shotguns.", "source": "https://senseos.gg/guides/rainbow-six-siege/attachments/"},
+    {"when": "Y7S3, 2022-08-22", "what": "Vertical recoil raised on all weapons; suppressor damage cut removed; flash hider removed from DMRs; compensator/muzzle brake/vertical grip/angled grip/extended barrel/laser added to many more weapons. Vertical grip made 'more impactful' (value then +25%).", "source": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-preseason-designers-notes"},
+    {"when": "Y8S1, 2023-02-20", "what": "Compensator horizontal 15% -> 35%. Muzzle brake first-shot 45% -> 50%.", "source": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2fOZy6mrCdlSuGhNFSYrK9/y8s1-designers-notes"},
+    {"when": "Y8S1.2, 2023-03", "what": "Extended barrel damage bonus 15% -> 12%.", "source": "https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3CaOcX8mO9qYfRGU9AMN0a/y8s12-designers-notes"},
+    {"when": "Y9S1, 2024-02-26", "what": "Vertical grip 25% -> 20%; angled grip = +20% reload (lost ADS bonus); horizontal grip (+5% move) replaces 'none'; laser = +10% ADS, lost hip-fire bonus.", "source": "https://ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/3jBlCdtRBQx2sCjmY2umNu/y9s1-designers-notes"},
+    {"when": "Y11S1 / Y11S2, 2026", "what": "F2 got grips (Y11S1); Nomad's AK-74M got all three grips (Y11S2). Availability only.", "source": "https://senseos.gg/guides/rainbow-six-siege/attachments/"},
+    {"when": "Y11S3, 2026-08-17", "what": "Muzzle brake no longer available on Mk 14 EBR and AR-15.50 (first-shot recoil of both raised). Availability only.", "source": "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/PONCuRt8LaCr3O31NkBQb/y11s3-designers-notes"},
+    {"when": "Y11S4, 2026-11-17", "what": "No attachment effect changes. New MBZ-19 listed with all five barrel options + laser, no grips.", "source": "https://www.ubisoft.com/en-ca/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes"}
+  ],
+  "summary": "KNOWN (official, Ubisoft designer's notes): compensator = horizontal recoil only, 35% since Y8S1; muzzle brake = first-shot kick -50% since Y8S1; vertical grip = +20% vertical recoil control since Y9S1; angled grip (+20% reload), horizontal grip (+5% move), laser (+10% ADS), suppressor and extended barrel have NO recoil effect. The flash hider is vertical-only since Y6S2 but Ubisoft never published its number. A community dataset (hanslhansl, GitHub + xlsx, last updated Sep 2025, workbook labelled Y11S3.3) gives flash hider -20% vertical, compensator -40% horizontal, muzzle brake -50% first shot, vertical grip -20% vertical; it agrees with Ubisoft on muzzle brake and vertical grip, and differs on compensator (40 vs 35). All effects appear to be one universal percentage per attachment (Ubisoft lists them as 'Base Stats' and never mentions per-weapon values), but nobody has published per-weapon verification. UNKNOWN: the exact flash hider percentage (best guess 0.80, medium confidence), whether the muzzle brake still shortens re-centering time, how '+20% control' maps to a multiplier, whether effects multiply or add when a barrel and a grip are both equipped (assumed independent: vertical = barrel_v x grip_v), and whether first-shot kick is also scaled by the vertical grip / flash hider (assumed yes, since they are said to reduce vertical recoil of every shot). Best honest calculator model: per shot, vertical_kick x= barrel.flash_hider(0.80) x grip.vertical_grip(0.80); horizontal_kick x= barrel.compensator(0.65, alt 0.60); first shot vertical x= muzzle_brake(0.50) only on shot 1; suppressor/extended barrel/angled/horizontal grip/laser = 1.0. Because the bot already measures real kicks in the Shooting Range, the most reliable way to settle the uncertain numbers (flash hider, compensator 35 vs 40, vertical grip) is to measure one automatic weapon with and without each attachment and take the ratio of the totals; treat the table here as the fallback."
+}

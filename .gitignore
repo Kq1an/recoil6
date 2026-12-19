@@ -1,0 +1,36 @@
+# Build outputs
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller work dirs
+__pycache__/
+*.egg-info/
+
+# Extracted / decompiled artifacts (NOT ours, do not redistribute)
+extract/
+r6_recoil.pyc
+
+# Local output / debug / captures (not source)
+output/
+tool-results/
+
+# Settings / logs the running app writes
+*.log
+*.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Virtual envs
+.venv/
+venv/
+env/

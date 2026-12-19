@@ -1,0 +1,474 @@
+{
+ "attack": [
+  {
+   "index": 0,
+   "name": "Striker",
+   "in_plan": false,
+   "read_by_ocr": "Striker"
+  },
+  {
+   "index": 1,
+   "name": "Sledge",
+   "in_plan": false,
+   "read_by_ocr": "?cell1"
+  },
+  {
+   "index": 2,
+   "name": "Thatcher",
+   "in_plan": true,
+   "read_by_ocr": "Thatcher"
+  },
+  {
+   "index": 3,
+   "name": "Ash",
+   "in_plan": false,
+   "read_by_ocr": "Ash"
+  },
+  {
+   "index": 4,
+   "name": "Thermite",
+   "in_plan": false,
+   "read_by_ocr": "Thermite"
+  },
+  {
+   "index": 5,
+   "name": "Twitch",
+   "in_plan": false,
+   "read_by_ocr": "Twitch"
+  },
+  {
+   "index": 6,
+   "name": "Montagne",
+   "in_plan": false,
+   "read_by_ocr": "?cell6"
+  },
+  {
+   "index": 7,
+   "name": "Glaz",
+   "in_plan": true,
+   "read_by_ocr": "Glaz"
+  },
+  {
+   "index": 8,
+   "name": "Fuze",
+   "in_plan": false,
+   "read_by_ocr": "Fuze"
+  },
+  {
+   "index": 9,
+   "name": "Blitz",
+   "in_plan": false,
+   "read_by_ocr": "Blitz"
+  },
+  {
+   "index": 10,
+   "name": "IQ",
+   "in_plan": true,
+   "read_by_ocr": "?cell10"
+  },
+  {
+   "index": 11,
+   "name": "Buck",
+   "in_plan": true,
+   "read_by_ocr": "Buck"
+  },
+  {
+   "index": 12,
+   "name": "Blackbeard",
+   "in_plan": true,
+   "read_by_ocr": "Blackbeard"
+  },
+  {
+   "index": 13,
+   "name": "Capitão",
+   "in_plan": true,
+   "read_by_ocr": "Capitão"
+  },
+  {
+   "index": 14,
+   "name": "Hibana",
+   "in_plan": true,
+   "read_by_ocr": "Hibana"
+  },
+  {
+   "index": 15,
+   "name": "Jackal",
+   "in_plan": true,
+   "read_by_ocr": "Jackal"
+  },
+  {
+   "index": 16,
+   "name": "Ying",
+   "in_plan": true,
+   "read_by_ocr": "Ying"
+  },
+  {
+   "index": 17,
+   "name": "Zofia",
+   "in_plan": true,
+   "read_by_ocr": "?cell17"
+  },
+  {
+   "index": 18,
+   "name": "Dokkaebi",
+   "in_plan": false,
+   "read_by_ocr": "Dokkaebi"
+  },
+  {
+   "index": 19,
+   "name": "Lion",
+   "in_plan": true,
+   "read_by_ocr": "Lion"
+  },
+  {
+   "index": 20,
+   "name": "Finka",
+   "in_plan": true,
+   "read_by_ocr": "Finka"
+  },
+  {
+   "index": 21,
+   "name": "Maverick",
+   "in_plan": true,
+   "read_by_ocr": "Maverick"
+  },
+  {
+   "index": 22,
+   "name": "Nomad",
+   "in_plan": false,
+   "read_by_ocr": "?cell22"
+  },
+  {
+   "index": 23,
+   "name": "Gridlock",
+   "in_plan": true,
+   "read_by_ocr": "?cell23"
+  },
+  {
+   "index": 24,
+   "name": "Nokk",
+   "in_plan": false,
+   "read_by_ocr": "Nokk"
+  },
+  {
+   "index": 25,
+   "name": "Amaru",
+   "in_plan": false,
+   "read_by_ocr": "Amaru"
+  },
+  {
+   "index": 26,
+   "name": "Kali",
+   "in_plan": true,
+   "read_by_ocr": "Kali"
+  },
+  {
+   "index": 27,
+   "name": "Iana",
+   "in_plan": true,
+   "read_by_ocr": "Iana"
+  },
+  {
+   "index": 28,
+   "name": "Ace",
+   "in_plan": true,
+   "read_by_ocr": "Ace"
+  },
+  {
+   "index": 29,
+   "name": "Zero",
+   "in_plan": true,
+   "read_by_ocr": "Zero"
+  },
+  {
+   "index": 30,
+   "name": "Flores",
+   "in_plan": false,
+   "read_by_ocr": "?cell30"
+  },
+  {
+   "index": 31,
+   "name": "Osa",
+   "in_plan": true,
+   "read_by_ocr": "?cell31"
+  },
+  {
+   "index": 32,
+   "name": "Sens",
+   "in_plan": true,
+   "read_by_ocr": "?cell32"
+  },
+  {
+   "index": 33,
+   "name": "Grim",
+   "in_plan": false,
+   "read_by_ocr": "Grim"
+  },
+  {
+   "index": 34,
+   "name": "Brava",
+   "in_plan": false,
+   "read_by_ocr": "?cell34"
+  },
+  {
+   "index": 35,
+   "name": "Ram",
+   "in_plan": true,
+   "read_by_ocr": "Ram"
+  },
+  {
+   "index": 36,
+   "name": "Deimos",
+   "in_plan": true,
+   "read_by_ocr": "Deimos"
+  },
+  {
+   "index": 37,
+   "name": "Rauora",
+   "in_plan": false,
+   "read_by_ocr": "On\\0Rx"
+  },
+  {
+   "index": 38,
+   "name": "Solid Snake",
+   "in_plan": true,
+   "read_by_ocr": "Solid Snake"
+  }
+ ],
+ "defense": [
+  {
+   "index": 0,
+   "name": "Sentry",
+   "in_plan": false,
+   "read_by_ocr": "Sentry"
+  },
+  {
+   "index": 1,
+   "name": "Smoke",
+   "in_plan": false,
+   "read_by_ocr": "Smoke"
+  },
+  {
+   "index": 2,
+   "name": "Mute",
+   "in_plan": true,
+   "read_by_ocr": "Mute"
+  },
+  {
+   "index": 3,
+   "name": "Castle",
+   "in_plan": false,
+   "read_by_ocr": "?cell3"
+  },
+  {
+   "index": 4,
+   "name": "Pulse",
+   "in_plan": true,
+   "read_by_ocr": "Pulse"
+  },
+  {
+   "index": 5,
+   "name": "Doc",
+   "in_plan": false,
+   "read_by_ocr": "Doc"
+  },
+  {
+   "index": 6,
+   "name": "Rook",
+   "in_plan": true,
+   "read_by_ocr": "Rook"
+  },
+  {
+   "index": 7,
+   "name": "Kapkan",
+   "in_plan": false,
+   "read_by_ocr": "?cell7"
+  },
+  {
+   "index": 8,
+   "name": "Tachanka",
+   "in_plan": true,
+   "read_by_ocr": "Tachanka"
+  },
+  {
+   "index": 9,
+   "name": "Jäger",
+   "in_plan": true,
+   "read_by_ocr": "Jäger"
+  },
+  {
+   "index": 10,
+   "name": "Bandit",
+   "in_plan": false,
+   "read_by_ocr": "Bandit"
+  },
+  {
+   "index": 11,
+   "name": "Frost",
+   "in_plan": true,
+   "read_by_ocr": "Frost"
+  },
+  {
+   "index": 12,
+   "name": "Valkyrie",
+   "in_plan": true,
+   "read_by_ocr": "Valkyrie"
+  },
+  {
+   "index": 13,
+   "name": "Caveira",
+   "in_plan": true,
+   "read_by_ocr": "Caveira"
+  },
+  {
+   "index": 14,
+   "name": "Echo",
+   "in_plan": true,
+   "read_by_ocr": "?cell14"
+  },
+  {
+   "index": 15,
+   "name": "Mira",
+   "in_plan": false,
+   "read_by_ocr": "Mira"
+  },
+  {
+   "index": 16,
+   "name": "Lesion",
+   "in_plan": true,
+   "read_by_ocr": "Lesion"
+  },
+  {
+   "index": 17,
+   "name": "Ela",
+   "in_plan": true,
+   "read_by_ocr": "Ela"
+  },
+  {
+   "index": 18,
+   "name": "Vigil",
+   "in_plan": true,
+   "read_by_ocr": "Vigil"
+  },
+  {
+   "index": 19,
+   "name": "Maestro",
+   "in_plan": false,
+   "read_by_ocr": "Maestro"
+  },
+  {
+   "index": 20,
+   "name": "Alibi",
+   "in_plan": true,
+   "read_by_ocr": "?cell20"
+  },
+  {
+   "index": 21,
+   "name": "Clash",
+   "in_plan": false,
+   "read_by_ocr": "Clash"
+  },
+  {
+   "index": 22,
+   "name": "Kaid",
+   "in_plan": true,
+   "read_by_ocr": "Kaid"
+  },
+  {
+   "index": 23,
+   "name": "Mozzie",
+   "in_plan": false,
+   "read_by_ocr": "Mozzie"
+  },
+  {
+   "index": 24,
+   "name": "Warden",
+   "in_plan": false,
+   "read_by_ocr": "Warden"
+  },
+  {
+   "index": 25,
+   "name": "Goyo",
+   "in_plan": true,
+   "read_by_ocr": "?cell25"
+  },
+  {
+   "index": 26,
+   "name": "Wamai",
+   "in_plan": false,
+   "read_by_ocr": "Wamai"
+  },
+  {
+   "index": 27,
+   "name": "Oryx",
+   "in_plan": false,
+   "read_by_ocr": "Oryx"
+  },
+  {
+   "index": 28,
+   "name": "Melusi",
+   "in_plan": false,
+   "read_by_ocr": "Melusi"
+  },
+  {
+   "index": 29,
+   "name": "Aruni",
+   "in_plan": true,
+   "read_by_ocr": "Aruni"
+  },
+  {
+   "index": 30,
+   "name": "Thunderbird",
+   "in_plan": false,
+   "read_by_ocr": "?cell30"
+  },
+  {
+   "index": 31,
+   "name": "Thorn",
+   "in_plan": true,
+   "read_by_ocr": "?cell31"
+  },
+  {
+   "index": 32,
+   "name": "Azami",
+   "in_plan": false,
+   "read_by_ocr": "Azami"
+  },
+  {
+   "index": 33,
+   "name": "Solis",
+   "in_plan": false,
+   "read_by_ocr": "Solis"
+  },
+  {
+   "index": 34,
+   "name": "Fenrir",
+   "in_plan": false,
+   "read_by_ocr": "Fenrir"
+  },
+  {
+   "index": 35,
+   "name": "Tubarão",
+   "in_plan": false,
+   "read_by_ocr": "?cell35"
+  },
+  {
+   "index": 36,
+   "name": "Skopós",
+   "in_plan": true,
+   "read_by_ocr": "Skopós"
+  },
+  {
+   "index": 37,
+   "name": "Denari",
+   "in_plan": true,
+   "read_by_ocr": "Denari"
+  },
+  {
+   "index": 38,
+   "name": "Noor",
+   "in_plan": true,
+   "read_by_ocr": "Noor"
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "Ace": {
+  "primary": [
+   "AK-12",
+   "M1014"
+  ],
+  "secondary": [
+   "P9"
+  ]
+ },
+ "Alibi": {
+  "primary": [
+   "ACS12",
+   "Mx4 Storm"
+  ],
+  "secondary": [
+   "Bailiff 410",
+   "Keratos .357"
+  ]
+ },
+ "Amaru": {
+  "primary": [
+   "G8A1",
+   "SuperNova"
+  ],
+  "secondary": [
+   "Gonne-6",
+   "ITA12S",
+   "SMG-11"
+  ]
+ },
+ "Aruni": {
+  "primary": [
+   "Mk 14 EBR",
+   "P10 RONI"
+  ],
+  "secondary": [
+   "PRB92"
+  ]
+ },
+ "Ash": {
+  "primary": [
+   "G36C",
+   "R4-C"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "M45 MEUSOC"
+  ]
+ },
+ "Azami": {
+  "primary": [
+   "9x19VSN",
+   "ACS12"
+  ],
+  "secondary": [
+   "D-50"
+  ]
+ },
+ "Bandit": {
+  "primary": [
+   "M870",
+   "MP7"
+  ],
+  "secondary": [
+   "Keratos .357",
+   "P12"
+  ]
+ },
+ "Blackbeard": {
+  "primary": [
+   "Mk17 CQB",
+   "SR-25"
+  ],
+  "secondary": []
+ },
+ "Blitz": {
+  "primary": [],
+  "secondary": [
+   "P12"
+  ]
+ },
+ "Brava": {
+  "primary": [
+   "CAMRS",
+   "PARA-308"
+  ],
+  "secondary": [
+   "Super Shorty",
+   "USP40"
+  ]
+ },
+ "Buck": {
+  "primary": [
+   "C8-SFW",
+   "CAMRS"
+  ],
+  "secondary": [
+   "Mk1 9mm"
+  ]
+ },
+ "Capitão": {
+  "primary": [
+   "M249",
+   "PARA-308",
+   "PMR90A2"
+  ],
+  "secondary": [
+   "Gonne-6",
+   "PRB92"
+  ]
+ },
+ "Castle": {
+  "primary": [
+   "M1014",
+   "UMP45"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "M45 MEUSOC",
+   "Super Shorty"
+  ]
+ },
+ "Caveira": {
+  "primary": [
+   "M12",
+   "SPAS-15"
+  ],
+  "secondary": [
+   "Luison"
+  ]
+ },
+ "Clash": {
+  "primary": [],
+  "secondary": [
+   "P-10C",
+   "SPSMG9",
+   "Super Shorty"
+  ]
+ },
+ "Deimos": {
+  "primary": [
+   "AK-74M",
+   "M590A1"
+  ],
+  "secondary": [
+   ".44 Vendetta"
+  ]
+ },
+ "Denari": {
+  "primary": [
+   "FMG-9",
+   "Scorpion EVO 3 A1"
+  ],
+  "secondary": [
+   "Glaive-12",
+   "P226 Mk 25"
+  ]
+ },
+ "Doc": {
+  "primary": [
+   "MP5",
+   "P90",
+   "SG-CQB"
+  ],
+  "secondary": [
+   "Bailiff 410",
+   "LFP586",
+   "P9"
+  ]
+ },
+ "Dokkaebi": {
+  "primary": [
+   "BOSG.12.2",
+   "Mk 14 EBR",
+   "XK23"
+  ],
+  "secondary": [
+   "C75 Auto",
+   "Gonne-6",
+   "SMG-12"
+  ]
+ },
+ "Echo": {
+  "primary": [
+   "MP5SD",
+   "SuperNova"
+  ],
+  "secondary": [
+   "Bearing 9",
+   "P229"
+  ]
+ },
+ "Ela": {
+  "primary": [
+   "FO-12",
+   "Scorpion EVO 3 A1"
+  ],
+  "secondary": [
+   "RG15"
+  ]
+ },
+ "Fenrir": {
+  "primary": [
+   "MP7",
+   "SASG-12"
+  ],
+  "secondary": [
+   "5.7 USG"
+  ]
+ },
+ "Finka": {
+  "primary": [
+   "6P41",
+   "SASG-12",
+   "Spear .308"
+  ],
+  "secondary": [
+   "GSh-18",
+   "PMM"
+  ]
+ },
+ "Flores": {
+  "primary": [
+   "AR33",
+   "SR-25",
+   "T-95 LSW"
+  ],
+  "secondary": [
+   "GSh-18"
+  ]
+ },
+ "Frost": {
+  "primary": [
+   "9mm C1",
+   "Super 90"
+  ],
+  "secondary": [
+   "ITA12S",
+   "Mk1 9mm"
+  ]
+ },
+ "Fuze": {
+  "primary": [
+   "6P41",
+   "AK-12"
+  ],
+  "secondary": [
+   "GSh-18",
+   "PMM"
+  ]
+ },
+ "Glaz": {
+  "primary": [
+   "OTs-03"
+  ],
+  "secondary": [
+   "Bearing 9",
+   "Gonne-6",
+   "PMM"
+  ]
+ },
+ "Goyo": {
+  "primary": [
+   "TCSG12",
+   "Vector .45 ACP"
+  ],
+  "secondary": [
+   "P229"
+  ]
+ },
+ "Gridlock": {
+  "primary": [
+   "F90",
+   "M249 SAW"
+  ],
+  "secondary": [
+   "SDP 9mm",
+   "Super Shorty"
+  ]
+ },
+ "Grim": {
+  "primary": [
+   "552 Commando",
+   "SG-CQB"
+  ],
+  "secondary": [
+   "Bailiff 410",
+   "P229"
+  ]
+ },
+ "Hibana": {
+  "primary": [
+   "PMR90A2",
+   "SuperNova",
+   "Type-89"
+  ],
+  "secondary": [
+   "Bearing 9",
+   "P229"
+  ]
+ },
+ "IQ": {
+  "primary": [
+   "552 Commando",
+   "AUG A2",
+   "G8A1"
+  ],
+  "secondary": [
+   "P12"
+  ]
+ },
+ "Iana": {
+  "primary": [
+   "ARX200",
+   "G36C"
+  ],
+  "secondary": [
+   "Gonne-6",
+   "Mk1 9mm"
+  ]
+ },
+ "Jackal": {
+  "primary": [
+   "C7E",
+   "ITA12L",
+   "PDW9"
+  ],
+  "secondary": [
+   "ITA12S",
+   "USP40"
+  ]
+ },
+ "Jäger": {
+  "primary": [
+   "416-C Carbine",
+   "M870",
+   "MBZ-19"
+  ],
+  "secondary": [
+   "P-10C",
+   "P12"
+  ]
+ },
+ "Kaid": {
+  "primary": [
+   "AUG A3",
+   "TCSG12"
+  ],
+  "secondary": [
+   ".44 Mag Semi-Auto",
+   "LFP586"
+  ]
+ },
+ "Kali": {
+  "primary": [
+   "CSRX 300"
+  ],
+  "secondary": [
+   "C75 Auto",
+   "P226 Mk 25",
+   "SPSMG9"
+  ]
+ },
+ "Kapkan": {
+  "primary": [
+   "9x19VSN",
+   "SASG-12"
+  ],
+  "secondary": [
+   "GSh-18",
+   "PMM"
+  ]
+ },
+ "Lesion": {
+  "primary": [
+   "SIX12 SD",
+   "T-5 SMG"
+  ],
+  "secondary": [
+   "Q-929"
+  ]
+ },
+ "Lion": {
+  "primary": [
+   "417",
+   "SG-CQB",
+   "V308"
+  ],
+  "secondary": [
+   "LFP586",
+   "P9"
+  ]
+ },
+ "Maestro": {
+  "primary": [
+   "ACS12",
+   "ALDA 5.56"
+  ],
+  "secondary": [
+   "Bailiff 410",
+   "Keratos .357"
+  ]
+ },
+ "Maverick": {
+  "primary": [
+   "AR-15.50",
+   "M4"
+  ],
+  "secondary": [
+   "1911 TACOPS",
+   "C75 Auto",
+   "Reaper MK2"
+  ]
+ },
+ "Melusi": {
+  "primary": [
+   "MP5",
+   "Super 90"
+  ],
+  "secondary": [
+   "ITA12S",
+   "RG15"
+  ]
+ },
+ "Mira": {
+  "primary": [
+   "ITA12L",
+   "Vector .45 ACP"
+  ],
+  "secondary": [
+   "ITA12S",
+   "USP40"
+  ]
+ },
+ "Montagne": {
+  "primary": [],
+  "secondary": [
+   "LFP586",
+   "P9"
+  ]
+ },
+ "Mozzie": {
+  "primary": [
+   "Commando 9",
+   "P10 RONI"
+  ],
+  "secondary": [
+   "SDP 9mm",
+   "Super Shorty"
+  ]
+ },
+ "Mute": {
+  "primary": [
+   "M590A1",
+   "MP5K"
+  ],
+  "secondary": [
+   "P226 Mk 25",
+   "SMG-11"
+  ]
+ },
+ "Nomad": {
+  "primary": [
+   "AK-74M",
+   "ARX200"
+  ],
+  "secondary": [
+   ".44 Mag Semi-Auto",
+   "PRB92"
+  ]
+ },
+ "Noor": {
+  "primary": [
+   "ALDA 5.56",
+   "Commando 9"
+  ],
+  "secondary": [
+   "1911 TACOPS",
+   "Bailiff 410"
+  ]
+ },
+ "Nøkk": {
+  "primary": [
+   "FMG-9",
+   "PMR90A2",
+   "SIX12 SD"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "D-50"
+  ]
+ },
+ "Oryx": {
+  "primary": [
+   "SPAS-12",
+   "T-5 SMG"
+  ],
+  "secondary": [
+   "Bailiff 410",
+   "Reaper MK2",
+   "USP40"
+  ]
+ },
+ "Osa": {
+  "primary": [
+   "556xi",
+   "PDW9"
+  ],
+  "secondary": [
+   "PMM"
+  ]
+ },
+ "Pulse": {
+  "primary": [
+   "M1014",
+   "UMP45"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "M45 MEUSOC",
+   "Reaper MK2"
+  ]
+ },
+ "Ram": {
+  "primary": [
+   "LMG-E",
+   "R4-C"
+  ],
+  "secondary": [
+   "Mk1 9mm"
+  ]
+ },
+ "Rauora": {
+  "primary": [
+   "417",
+   "M249",
+   "XK23"
+  ],
+  "secondary": [
+   "GSh-18",
+   "Reaper MK2"
+  ]
+ },
+ "Rook": {
+  "primary": [
+   "MP5",
+   "P90",
+   "SG-CQB"
+  ],
+  "secondary": [
+   "LFP586",
+   "P9",
+   "Reaper MK2"
+  ]
+ },
+ "Sens": {
+  "primary": [
+   "417",
+   "POF9",
+   "XK23"
+  ],
+  "secondary": [
+   "SDP 9mm"
+  ]
+ },
+ "Sentry": {
+  "primary": [
+   "Commando 9",
+   "M870",
+   "TCSG12"
+  ],
+  "secondary": [
+   "C75 Auto",
+   "Super Shorty"
+  ]
+ },
+ "Skopós": {
+  "primary": [
+   "PCX-33"
+  ],
+  "secondary": [
+   "P229"
+  ]
+ },
+ "Sledge": {
+  "primary": [
+   "L85A2",
+   "M590A1"
+  ],
+  "secondary": [
+   "P226 Mk 25",
+   "Reaper MK2"
+  ]
+ },
+ "Smoke": {
+  "primary": [
+   "FMG-9",
+   "M590A1"
+  ],
+  "secondary": [
+   "P226 Mk 25",
+   "SMG-11"
+  ]
+ },
+ "Solid Snake": {
+  "primary": [
+   "F2",
+   "PMR90A2"
+  ],
+  "secondary": [
+   "TACIT .45"
+  ]
+ },
+ "Solis": {
+  "primary": [
+   "ITA12L",
+   "P90"
+  ],
+  "secondary": [
+   "SMG-11"
+  ]
+ },
+ "Striker": {
+  "primary": [
+   "M249",
+   "M4",
+   "SR-25"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "ITA12S"
+  ]
+ },
+ "Tachanka": {
+  "primary": [
+   "9x19VSN",
+   "DP27"
+  ],
+  "secondary": [
+   "Bearing 9",
+   "GSh-18",
+   "PMM"
+  ]
+ },
+ "Thatcher": {
+  "primary": [
+   "AR33",
+   "L85A2",
+   "M590A1",
+   "PMR90A2"
+  ],
+  "secondary": [
+   "P226 Mk 25"
+  ]
+ },
+ "Thermite": {
+  "primary": [
+   "556xi",
+   "M1014"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "ITA12S",
+   "M45 MEUSOC"
+  ]
+ },
+ "Thorn": {
+  "primary": [
+   "M870",
+   "UZK50Gi"
+  ],
+  "secondary": [
+   "1911 TACOPS",
+   "C75 Auto"
+  ]
+ },
+ "Thunderbird": {
+  "primary": [
+   "MBZ-19",
+   "SPAS-15",
+   "Spear .308"
+  ],
+  "secondary": [
+   "Bearing 9",
+   "ITA12S",
+   "Q-929"
+  ]
+ },
+ "Tubarão": {
+  "primary": [
+   "AR-15.50",
+   "MPX"
+  ],
+  "secondary": [
+   "P226 Mk 25"
+  ]
+ },
+ "Twitch": {
+  "primary": [
+   "417",
+   "F2",
+   "SG-CQB"
+  ],
+  "secondary": [
+   "LFP586",
+   "P9"
+  ]
+ },
+ "Valkyrie": {
+  "primary": [
+   "MPX",
+   "SPAS-12"
+  ],
+  "secondary": [
+   "D-50"
+  ]
+ },
+ "Vigil": {
+  "primary": [
+   "BOSG.12.2",
+   "K1A"
+  ],
+  "secondary": [
+   "C75 Auto",
+   "SMG-12"
+  ]
+ },
+ "Wamai": {
+  "primary": [
+   "AUG A2",
+   "MP5K"
+  ],
+  "secondary": [
+   "Keratos .357",
+   "P12",
+   "Super Shorty"
+  ]
+ },
+ "Warden": {
+  "primary": [
+   "M590A1",
+   "MBZ-19",
+   "MPX"
+  ],
+  "secondary": [
+   "P-10C",
+   "SMG-12"
+  ]
+ },
+ "Ying": {
+  "primary": [
+   "SIX12",
+   "T-95 LSW"
+  ],
+  "secondary": [
+   "Q-929",
+   "Reaper MK2"
+  ]
+ },
+ "Zero": {
+  "primary": [
+   "MP7",
+   "SC3000K"
+  ],
+  "secondary": [
+   "5.7 USG",
+   "Gonne-6"
+  ]
+ },
+ "Zofia": {
+  "primary": [
+   "LMG-E",
+   "M762"
+  ],
+  "secondary": [
+   "RG15"
+  ]
+ }
+}

@@ -1,0 +1,572 @@
+[
+ {
+  "name": "416-C Carbine",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "417",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "552 Commando",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "556xi",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "6P41",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "9mm C1",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "9x19VSN",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "ACS12",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "AK-12",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "AK-74M",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "ALDA 5.56",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "AR-15.50",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "AR33",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "ARX200",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "AUG A2",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "AUG A3",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "BOSG.12.2",
+  "slot": "primary",
+  "fire_type": "Double barrel"
+ },
+ {
+  "name": "C7E",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "C8-SFW",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "CAMRS",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Commando 9",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "CSRX 300",
+  "slot": "primary",
+  "fire_type": "Bolt action"
+ },
+ {
+  "name": "DP27",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "F2",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "F90",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "FMG-9",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "FO-12",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "G36C",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "G8A1",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "ITA12L",
+  "slot": "primary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "K1A",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "L85A2",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "LMG-E",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "M1014",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "M12",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "M249",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "M249 SAW",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "M4",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "M590A1",
+  "slot": "primary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "M762",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "M870",
+  "slot": "primary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "MBZ-19",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "Mk 14 EBR",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "MP5",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "MP5K",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "MP5SD",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "MP7",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "MPX",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "Mx4 Storm",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "OTs-03",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "P10 RONI",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "P90",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "PARA-308",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "PCX-33",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "PDW9",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "PMR90A2",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "POF9",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "R4-C",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "SASG-12",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SC3000K",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "Scorpion EVO 3 A1",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "SG-CQB",
+  "slot": "primary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "SIX12",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SIX12 SD",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SPAS-12",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SPAS-15",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Spear .308",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "SR-25",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Super 90",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SuperNova",
+  "slot": "primary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "T-5 SMG",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "T-95 LSW",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "TCSG12",
+  "slot": "primary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Type-89",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "UMP45",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "UZK50Gi",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "V308",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "Vector .45 ACP",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "XK23",
+  "slot": "primary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": ".44 Mag Semi-Auto",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": ".44 Vendetta",
+  "slot": "secondary",
+  "fire_type": "Revolver"
+ },
+ {
+  "name": "1911 TACOPS",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "5.7 USG",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Bailiff 410",
+  "slot": "secondary",
+  "fire_type": "Revolver"
+ },
+ {
+  "name": "Bearing 9",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "C75 Auto",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "D-50",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Glaive-12",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Gonne-6",
+  "slot": "secondary",
+  "fire_type": "Single shot"
+ },
+ {
+  "name": "GSh-18",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "ITA12S",
+  "slot": "secondary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "Keratos .357",
+  "slot": "secondary",
+  "fire_type": "Revolver"
+ },
+ {
+  "name": "LFP586",
+  "slot": "secondary",
+  "fire_type": "Revolver"
+ },
+ {
+  "name": "Luison",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "M45 MEUSOC",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Mk1 9mm",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Mk17 CQB",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "P-10C",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "P12",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "P226 Mk 25",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "P229",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "P9",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "PMM",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "PRB92",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Q-929",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "Reaper MK2",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "RG15",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SDP 9mm",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "SMG-11",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "SMG-12",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "SPSMG9",
+  "slot": "secondary",
+  "fire_type": "Full auto"
+ },
+ {
+  "name": "Super Shorty",
+  "slot": "secondary",
+  "fire_type": "Pump"
+ },
+ {
+  "name": "TACIT .45",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ },
+ {
+  "name": "USP40",
+  "slot": "secondary",
+  "fire_type": "Semi-auto"
+ }
+]

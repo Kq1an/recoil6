@@ -1,0 +1,1417 @@
+{
+ "generated": "2026-12-17",
+ "operators": {
+  "Striker": {
+   "side": "attack",
+   "primary": [
+    "M4",
+    "M249",
+    "SR-25"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "ITA12S"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/striker",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Sledge": {
+   "side": "attack",
+   "primary": [
+    "L85A2",
+    "M590A1"
+   ],
+   "secondary": [
+    "P226 Mk 25",
+    "Reaper MK2"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/sledge",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Thatcher": {
+   "side": "attack",
+   "primary": [
+    "AR33",
+    "L85A2",
+    "M590A1",
+    "PMR90A2"
+   ],
+   "secondary": [
+    "P226 Mk 25"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thatcher",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit"
+   ]
+  },
+  "Ash": {
+   "side": "attack",
+   "primary": [
+    "G36C",
+    "R4-C"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "M45 MEUSOC"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ash"
+   ]
+  },
+  "Thermite": {
+   "side": "attack",
+   "primary": [
+    "556xi",
+    "M1014"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "M45 MEUSOC",
+    "ITA12S"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thermite",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes"
+   ]
+  },
+  "Twitch": {
+   "side": "attack",
+   "primary": [
+    "F2",
+    "417",
+    "SG-CQB"
+   ],
+   "secondary": [
+    "P9",
+    "LFP586"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/twitch"
+   ]
+  },
+  "Montagne": {
+   "side": "attack",
+   "primary": [],
+   "secondary": [
+    "P9",
+    "LFP586"
+   ],
+   "other_weapons": [
+    "Le Roc Shield (primary slot, shield)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/montagne"
+   ]
+  },
+  "Glaz": {
+   "side": "attack",
+   "primary": [
+    "OTs-03"
+   ],
+   "secondary": [
+    "PMM",
+    "Gonne-6",
+    "Bearing 9"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/glaz"
+   ]
+  },
+  "Fuze": {
+   "side": "attack",
+   "primary": [
+    "AK-12",
+    "6P41"
+   ],
+   "secondary": [
+    "PMM",
+    "GSh-18"
+   ],
+   "other_weapons": [
+    "Ballistic Shield (primary slot, shield)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/fuze"
+   ]
+  },
+  "Blitz": {
+   "side": "attack",
+   "primary": [],
+   "secondary": [
+    "P12"
+   ],
+   "other_weapons": [
+    "G52-Tactical Shield (primary slot, shield)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/blitz"
+   ]
+  },
+  "IQ": {
+   "side": "attack",
+   "primary": [
+    "AUG A2",
+    "552 Commando",
+    "G8A1"
+   ],
+   "secondary": [
+    "P12"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/iq"
+   ]
+  },
+  "Buck": {
+   "side": "attack",
+   "primary": [
+    "C8-SFW",
+    "CAMRS"
+   ],
+   "secondary": [
+    "Mk1 9mm"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/buck"
+   ]
+  },
+  "Blackbeard": {
+   "side": "attack",
+   "primary": [
+    "Mk17 CQB",
+    "SR-25"
+   ],
+   "secondary": [],
+   "other_weapons": [
+    "H.U.L.L. Adaptable Shield (unique ability, mounts on primary)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/blackbeard",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/qvAE3p87KtfLUhvTVTjUg/y9s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/collisionpoint"
+   ]
+  },
+  "Capitão": {
+   "side": "attack",
+   "primary": [
+    "M249",
+    "PARA-308",
+    "PMR90A2"
+   ],
+   "secondary": [
+    "Gonne-6",
+    "PRB92"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/capitao",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit"
+   ]
+  },
+  "Hibana": {
+   "side": "attack",
+   "primary": [
+    "SuperNova",
+    "Type-89",
+    "PMR90A2"
+   ],
+   "secondary": [
+    "Bearing 9",
+    "P229"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/hibana",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit"
+   ]
+  },
+  "Jackal": {
+   "side": "attack",
+   "primary": [
+    "C7E",
+    "PDW9",
+    "ITA12L"
+   ],
+   "secondary": [
+    "USP40",
+    "ITA12S"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/jackal"
+   ]
+  },
+  "Ying": {
+   "side": "attack",
+   "primary": [
+    "T-95 LSW",
+    "SIX12"
+   ],
+   "secondary": [
+    "Q-929",
+    "Reaper MK2"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ying",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Zofia": {
+   "side": "attack",
+   "primary": [
+    "LMG-E",
+    "M762"
+   ],
+   "secondary": [
+    "RG15"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/zofia"
+   ]
+  },
+  "Dokkaebi": {
+   "side": "attack",
+   "primary": [
+    "BOSG.12.2",
+    "Mk 14 EBR",
+    "XK23"
+   ],
+   "secondary": [
+    "C75 Auto",
+    "Gonne-6",
+    "SMG-12"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/dokkaebi",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/systemoverride"
+   ]
+  },
+  "Lion": {
+   "side": "attack",
+   "primary": [
+    "417",
+    "SG-CQB",
+    "V308"
+   ],
+   "secondary": [
+    "LFP586",
+    "P9"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/lion"
+   ]
+  },
+  "Finka": {
+   "side": "attack",
+   "primary": [
+    "6P41",
+    "SASG-12",
+    "Spear .308"
+   ],
+   "secondary": [
+    "GSh-18",
+    "PMM"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/finka"
+   ]
+  },
+  "Maverick": {
+   "side": "attack",
+   "primary": [
+    "AR-15.50",
+    "M4"
+   ],
+   "secondary": [
+    "1911 TACOPS",
+    "C75 Auto",
+    "Reaper MK2"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/maverick",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes"
+   ]
+  },
+  "Nomad": {
+   "side": "attack",
+   "primary": [
+    "AK-74M",
+    "ARX200"
+   ],
+   "secondary": [
+    "PRB92",
+    ".44 Mag Semi-Auto"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/nomad"
+   ]
+  },
+  "Gridlock": {
+   "side": "attack",
+   "primary": [
+    "F90",
+    "M249 SAW"
+   ],
+   "secondary": [
+    "Super Shorty",
+    "SDP 9mm"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/gridlock"
+   ]
+  },
+  "Nøkk": {
+   "side": "attack",
+   "primary": [
+    "FMG-9",
+    "SIX12 SD",
+    "PMR90A2"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "D-50"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/nokk",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/tenfoldpursuit"
+   ]
+  },
+  "Amaru": {
+   "side": "attack",
+   "primary": [
+    "G8A1",
+    "SuperNova"
+   ],
+   "secondary": [
+    "Gonne-6",
+    "SMG-11",
+    "ITA12S"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/amaru"
+   ]
+  },
+  "Kali": {
+   "side": "attack",
+   "primary": [
+    "CSRX 300"
+   ],
+   "secondary": [
+    "SPSMG9",
+    "C75 Auto",
+    "P226 Mk 25"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/kali"
+   ]
+  },
+  "Iana": {
+   "side": "attack",
+   "primary": [
+    "ARX200",
+    "G36C"
+   ],
+   "secondary": [
+    "Gonne-6",
+    "Mk1 9mm"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/iana"
+   ]
+  },
+  "Ace": {
+   "side": "attack",
+   "primary": [
+    "AK-12",
+    "M1014"
+   ],
+   "secondary": [
+    "P9"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ace"
+   ]
+  },
+  "Zero": {
+   "side": "attack",
+   "primary": [
+    "MP7",
+    "SC3000K"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "Gonne-6"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/zero"
+   ]
+  },
+  "Flores": {
+   "side": "attack",
+   "primary": [
+    "AR33",
+    "SR-25",
+    "T-95 LSW"
+   ],
+   "secondary": [
+    "GSh-18"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/flores",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5fWCjoCU8toUJiBdMSj0UA/y11s1-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/silenthunt"
+   ]
+  },
+  "Osa": {
+   "side": "attack",
+   "primary": [
+    "556xi",
+    "PDW9"
+   ],
+   "secondary": [
+    "PMM"
+   ],
+   "other_weapons": [
+    "Talon-8 Clear Shield (unique ability, deployable)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/osa"
+   ]
+  },
+  "Sens": {
+   "side": "attack",
+   "primary": [
+    "417",
+    "POF9",
+    "XK23"
+   ],
+   "secondary": [
+    "SDP 9mm"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/sens",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes"
+   ]
+  },
+  "Grim": {
+   "side": "attack",
+   "primary": [
+    "552 Commando",
+    "SG-CQB"
+   ],
+   "secondary": [
+    "Bailiff 410",
+    "P229"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/grim"
+   ]
+  },
+  "Brava": {
+   "side": "attack",
+   "primary": [
+    "PARA-308",
+    "CAMRS"
+   ],
+   "secondary": [
+    "USP40",
+    "Super Shorty"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/brava"
+   ]
+  },
+  "Ram": {
+   "side": "attack",
+   "primary": [
+    "LMG-E",
+    "R4-C"
+   ],
+   "secondary": [
+    "Mk1 9mm"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ram",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/7bfYr7UJrJwiEp7zpQa0dd/y9s42-designers-notes"
+   ]
+  },
+  "Deimos": {
+   "side": "attack",
+   "primary": [
+    "AK-74M",
+    "M590A1"
+   ],
+   "secondary": [
+    ".44 Vendetta"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/deimos"
+   ]
+  },
+  "Rauora": {
+   "side": "attack",
+   "primary": [
+    "417",
+    "M249",
+    "XK23"
+   ],
+   "secondary": [
+    "Reaper MK2",
+    "GSh-18"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/rauora",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/prepphase",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2MNhboDBmsQKkWb5p8zqsg/y11s2-designers-notes"
+   ]
+  },
+  "Solid Snake": {
+   "side": "attack",
+   "primary": [
+    "F2",
+    "PMR90A2"
+   ],
+   "secondary": [
+    "TACIT .45"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/solid-snake",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/silenthunt"
+   ]
+  },
+  "Sentry": {
+   "side": "defense",
+   "primary": [
+    "Commando 9",
+    "M870",
+    "TCSG12"
+   ],
+   "secondary": [
+    "C75 Auto",
+    "Super Shorty"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/sentry",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Smoke": {
+   "side": "defense",
+   "primary": [
+    "M590A1",
+    "FMG-9"
+   ],
+   "secondary": [
+    "P226 Mk 25",
+    "SMG-11"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/smoke"
+   ]
+  },
+  "Mute": {
+   "side": "defense",
+   "primary": [
+    "MP5K",
+    "M590A1"
+   ],
+   "secondary": [
+    "P226 Mk 25",
+    "SMG-11"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/mute"
+   ]
+  },
+  "Castle": {
+   "side": "defense",
+   "primary": [
+    "UMP45",
+    "M1014"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "Super Shorty",
+    "M45 MEUSOC"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/castle"
+   ]
+  },
+  "Pulse": {
+   "side": "defense",
+   "primary": [
+    "UMP45",
+    "M1014"
+   ],
+   "secondary": [
+    "5.7 USG",
+    "M45 MEUSOC",
+    "Reaper MK2"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/pulse",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Doc": {
+   "side": "defense",
+   "primary": [
+    "MP5",
+    "P90",
+    "SG-CQB"
+   ],
+   "secondary": [
+    "P9",
+    "LFP586",
+    "Bailiff 410"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/doc",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal"
+   ]
+  },
+  "Rook": {
+   "side": "defense",
+   "primary": [
+    "MP5",
+    "P90",
+    "SG-CQB"
+   ],
+   "secondary": [
+    "Reaper MK2",
+    "P9",
+    "LFP586"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/rook",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Kapkan": {
+   "side": "defense",
+   "primary": [
+    "9x19VSN",
+    "SASG-12"
+   ],
+   "secondary": [
+    "PMM",
+    "GSh-18"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/kapkan"
+   ]
+  },
+  "Tachanka": {
+   "side": "defense",
+   "primary": [
+    "DP27",
+    "9x19VSN"
+   ],
+   "secondary": [
+    "PMM",
+    "GSh-18",
+    "Bearing 9"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/tachanka"
+   ]
+  },
+  "Jäger": {
+   "side": "defense",
+   "primary": [
+    "M870",
+    "416-C Carbine",
+    "MBZ-19"
+   ],
+   "secondary": [
+    "P12",
+    "P-10C"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/jager",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4Op8C264buFE1uaO6OjoRk/y10s33-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal"
+   ]
+  },
+  "Bandit": {
+   "side": "defense",
+   "primary": [
+    "MP7",
+    "M870"
+   ],
+   "secondary": [
+    "P12",
+    "Keratos .357"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/bandit",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4Op8C264buFE1uaO6OjoRk/y10s33-designers-notes"
+   ]
+  },
+  "Frost": {
+   "side": "defense",
+   "primary": [
+    "Super 90",
+    "9mm C1"
+   ],
+   "secondary": [
+    "Mk1 9mm",
+    "ITA12S"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/frost"
+   ]
+  },
+  "Valkyrie": {
+   "side": "defense",
+   "primary": [
+    "MPX",
+    "SPAS-12"
+   ],
+   "secondary": [
+    "D-50",
+    "Glaive-12"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "Added Glaive-12 to secondary. Ubisoft's operator page (and therefore the workbook) is stale; official patch notes Y11S3.2 (13 Oct 2026) say 'Valkyrie - Loadout - Secondary weapons: Added Glaive-12', also in the Y11S3 mid-season designer's notes; timesaver.gg (Nov 2026) lists it for her too.",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5K9s4APinlQlVsMNoMwR1Z/y11s32-patch-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/280F3jL91f371i6YbH3mew/designers-notes-y11s3-midseason-update",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/valkyrie",
+    "https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3"
+   ]
+  },
+  "Caveira": {
+   "side": "defense",
+   "primary": [
+    "M12",
+    "SPAS-15"
+   ],
+   "secondary": [
+    "Luison"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/caveira"
+   ]
+  },
+  "Echo": {
+   "side": "defense",
+   "primary": [
+    "MP5SD",
+    "SuperNova"
+   ],
+   "secondary": [
+    "Bearing 9",
+    "P229"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/echo"
+   ]
+  },
+  "Mira": {
+   "side": "defense",
+   "primary": [
+    "Vector .45 ACP",
+    "ITA12L"
+   ],
+   "secondary": [
+    "USP40",
+    "ITA12S"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/mira"
+   ]
+  },
+  "Lesion": {
+   "side": "defense",
+   "primary": [
+    "SIX12 SD",
+    "T-5 SMG"
+   ],
+   "secondary": [
+    "Q-929"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/lesion",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Ela": {
+   "side": "defense",
+   "primary": [
+    "Scorpion EVO 3 A1",
+    "FO-12"
+   ],
+   "secondary": [
+    "RG15"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/ela"
+   ]
+  },
+  "Vigil": {
+   "side": "defense",
+   "primary": [
+    "K1A",
+    "BOSG.12.2"
+   ],
+   "secondary": [
+    "C75 Auto",
+    "SMG-12"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/vigil"
+   ]
+  },
+  "Maestro": {
+   "side": "defense",
+   "primary": [
+    "ALDA 5.56",
+    "ACS12"
+   ],
+   "secondary": [
+    "Keratos .357",
+    "Bailiff 410"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/maestro"
+   ]
+  },
+  "Alibi": {
+   "side": "defense",
+   "primary": [
+    "Mx4 Storm",
+    "ACS12"
+   ],
+   "secondary": [
+    "Keratos .357",
+    "Bailiff 410"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/alibi"
+   ]
+  },
+  "Clash": {
+   "side": "defense",
+   "primary": [],
+   "secondary": [
+    "P-10C",
+    "SPSMG9",
+    "Super Shorty"
+   ],
+   "other_weapons": [
+    "CCE Shield MK2 (primary slot, shield)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/clash",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/8dJbwMqIt5Y8lZgwJRjWZ/y10s2-designers-notes"
+   ]
+  },
+  "Kaid": {
+   "side": "defense",
+   "primary": [
+    "AUG A3",
+    "TCSG12"
+   ],
+   "secondary": [
+    ".44 Mag Semi-Auto",
+    "LFP586"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/kaid"
+   ]
+  },
+  "Mozzie": {
+   "side": "defense",
+   "primary": [
+    "Commando 9",
+    "P10 RONI"
+   ],
+   "secondary": [
+    "SDP 9mm",
+    "Super Shorty"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/mozzie",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/3HSeMj81P0CL3m0N8FS5tK/y10s42-patch-notes"
+   ]
+  },
+  "Warden": {
+   "side": "defense",
+   "primary": [
+    "M590A1",
+    "MPX",
+    "MBZ-19"
+   ],
+   "secondary": [
+    "P-10C",
+    "SMG-12"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/warden",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal"
+   ]
+  },
+  "Goyo": {
+   "side": "defense",
+   "primary": [
+    "Vector .45 ACP",
+    "TCSG12"
+   ],
+   "secondary": [
+    "P229"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/goyo"
+   ]
+  },
+  "Wamai": {
+   "side": "defense",
+   "primary": [
+    "AUG A2",
+    "MP5K"
+   ],
+   "secondary": [
+    "Super Shorty",
+    "P12",
+    "Keratos .357"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/wamai",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Oryx": {
+   "side": "defense",
+   "primary": [
+    "SPAS-12",
+    "T-5 SMG"
+   ],
+   "secondary": [
+    "Bailiff 410",
+    "Reaper MK2",
+    "USP40"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/oryx",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Melusi": {
+   "side": "defense",
+   "primary": [
+    "MP5",
+    "Super 90"
+   ],
+   "secondary": [
+    "ITA12S",
+    "RG15"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/melusi"
+   ]
+  },
+  "Aruni": {
+   "side": "defense",
+   "primary": [
+    "P10 RONI",
+    "Mk 14 EBR"
+   ],
+   "secondary": [
+    "PRB92"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/aruni"
+   ]
+  },
+  "Thunderbird": {
+   "side": "defense",
+   "primary": [
+    "SPAS-15",
+    "Spear .308",
+    "MBZ-19"
+   ],
+   "secondary": [
+    "Bearing 9",
+    "Q-929",
+    "ITA12S"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thunderbird",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/collisionpoint"
+   ]
+  },
+  "Thorn": {
+   "side": "defense",
+   "primary": [
+    "UZK50Gi",
+    "M870"
+   ],
+   "secondary": [
+    "1911 TACOPS",
+    "C75 Auto"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/thorn"
+   ]
+  },
+  "Azami": {
+   "side": "defense",
+   "primary": [
+    "9x19VSN",
+    "ACS12"
+   ],
+   "secondary": [
+    "D-50"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/azami"
+   ]
+  },
+  "Solis": {
+   "side": "defense",
+   "primary": [
+    "ITA12L",
+    "P90"
+   ],
+   "secondary": [
+    "SMG-11"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/solis"
+   ]
+  },
+  "Fenrir": {
+   "side": "defense",
+   "primary": [
+    "MP7",
+    "SASG-12"
+   ],
+   "secondary": [
+    "5.7 USG"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/fenrir",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/4czc3hlHtXrd27crELGDcc/y10s3-designers-notes"
+   ]
+  },
+  "Tubarão": {
+   "side": "defense",
+   "primary": [
+    "MPX",
+    "AR-15.50"
+   ],
+   "secondary": [
+    "P226 Mk 25"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/tubarao"
+   ]
+  },
+  "Skopós": {
+   "side": "defense",
+   "primary": [
+    "PCX-33"
+   ],
+   "secondary": [
+    "P229"
+   ],
+   "other_weapons": [],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/skopos"
+   ]
+  },
+  "Denari": {
+   "side": "defense",
+   "primary": [
+    "Scorpion EVO 3 A1",
+    "FMG-9"
+   ],
+   "secondary": [
+    "Glaive-12",
+    "P226 Mk 25"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/denari",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/highstakes"
+   ]
+  },
+  "Noor": {
+   "side": "defense",
+   "primary": [
+    "Commando 9",
+    "ALDA 5.56"
+   ],
+   "secondary": [
+    "1911 TACOPS",
+    "Bailiff 410"
+   ],
+   "other_weapons": [
+    "Deployable Shield (gadget)"
+   ],
+   "status": "verified",
+   "changes_vs_workbook": "",
+   "sources": [
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/noor",
+    "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/splitfire"
+   ]
+  }
+ },
+ "summary": "All 78 operators (39 attack incl. Striker, 39 defense incl. Sentry) are present and marked verified. Method: the official Ubisoft operator pages (ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/<name>, loadout data read directly from each page) were taken as the base, then every Ubisoft patch note / designer's note / season page from Y9S4 and Y10S1 through Y11S4.1 (15 Dec 2026, current live) was swept for loadout changes (Added/Removed weapon), and timesaver.gg (Nov 2026) was used as a third list (all 78 of its picks are inside our lists). Result: the workbook matched the Ubisoft pages for all 78 operators, but the Ubisoft pages are stale in one place, so exactly ONE correction was needed: Valkyrie gets Glaive-12 as a secondary (added in Y11S3.2, 13 Oct 2026; Ubisoft's Valkyrie page still shows only the D-50). Things you asked about: (1) Capitao + PMR90A2 is CORRECT, not an error: the Y10S4 designer's notes list Capitao, Hibana, Nokk and Thatcher as operators receiving the PMR90A2, and the Operation Tenfold Pursuit season page says the same. (2) Blackbeard: Mk17 CQB and SR-25 are both PRIMARY weapons and he has NO secondary weapon (D-50 was removed in the Y9S4 remaster, which also states 'Primary Weapons (Mk-17 and SR-25)'; nothing in any later note moves the Mk17 CQB to the secondary slot). NOTE for the tool: INPUT_weapons.json lists 'Mk17 CQB' with slot=secondary, which disagrees with the game; in loadouts_verified.json it is placed under Blackbeard's primary, so the tool's weapon-slot field for it should be treated as primary (or the UI must not filter Blackbeard's primaries by that slot field). (3) Striker (M4, M249, SR-25 primary; 5.7 USG, ITA12S secondary) and Sentry (Commando 9, M870, TCSG12 primary; C75 Auto, Super Shorty secondary) are the generic recruits; Striker's M249 is confirmed only by Ubisoft's page (SR-25 and Sentry's TCSG12 are confirmed by Y10S3 notes). Recent loadout changes already reflected: MBZ-19 for Jager, Warden, Thunderbird (Y11S4); Doc lost the Stim Pistol (gadget, not in the tool list) but keeps MP5/P90/SG-CQB + P9/LFP586/Bailiff 410 (Y11S4); XK23 for Dokkaebi, Rauora, Sens (Y11S2); T-95 LSW for Flores (Y11S1); Jager P-10C and Bandit Keratos .357 (Y10S3.3); Mozzie Super Shorty (Y10S4.2); Thermite ITA12S and Maverick Reaper MK2 (Y10S4); Reaper MK2 for Sledge/Oryx/Pulse/Ying/Rook, SR-25 for Striker, TCSG12 for Sentry, Super Shorty for Wamai, Bailiff removed from Fenrir, Super Shorty removed from Lesion (Y10S3). other_weapons contains only shields: primary-slot shields (Montagne Le Roc, Blitz G52, Clash CCE Shield MK2, Fuze Ballistic Shield), unique-ability shields (Blackbeard H.U.L.L., Osa Talon-8) and the Deployable Shield gadget for the 13 operators that can take it (Denari, Echo, Ela, Frost, Noor, Pulse, Sentry, Smoke, Tachanka, Thorn, Thunderbird, Wamai, Warden). Other unique-ability launchers/crossbows (e.g. Capitao's crossbow, Kali's V-Lance) are not listed. Spelling note: Ubisoft writes Azami's gun as '9X19SVN'; it is the same weapon as the tool's '9x19VSN'. Unresolved / limits: Fandom (Rainbow Six Wiki), Liquipedia and IMFDB block automated access, so no wiki page could be read; the second source for most operators is the official patch-note history plus timesaver.gg picks rather than a wiki table. Ubisoft's CMS can lag (it missed Valkyrie's Glaive-12), so a future patch can make it stale again; a few early-Y10 hotfix patch notes (e.g. Y10S1.1, Y10S2.3) could not be opened but no loadout changes were reported for them in any search result."
+}

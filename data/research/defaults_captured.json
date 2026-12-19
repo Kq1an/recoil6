@@ -1,0 +1,54 @@
+{
+ "M4": {
+  "barrel": "flash_hider",
+  "grip": "vertical_grip",
+  "underbarrel": "laser",
+  "read": [
+   "O",
+   "HOLO A",
+   "FLASH HIDER",
+   "VERTICAL GRIP",
+   "LASER"
+  ],
+  "from": "Striker: Striker__M4__ITA12S.png",
+  "operator": "Striker",
+  "matches_recording_operator": false
+ },
+ "M249": {
+  "barrel": "compensator",
+  "grip": "vertical_grip",
+  "underbarrel": "none",
+  "read": [
+   "O RED DOT B",
+   "COMPENSATOR",
+   "T VERTICAL GRIP"
+  ],
+  "from": "Striker: Striker__M249__ITA12S.png",
+  "operator": "Striker",
+  "matches_recording_operator": false
+ },
+ "SR-25": {
+  "barrel": "muzzle_brake",
+  "grip": "vertical_grip",
+  "underbarrel": "none",
+  "read": [
+   "O TELESCOPIC B",
+   "MUZZLE BRAKE",
+   "T VERTICAL GRIP"
+  ],
+  "from": "Striker: Striker__SR-25__ITA12S.png",
+  "operator": "Striker",
+  "matches_recording_operator": false
+ },
+ "5.7 USG": {
+  "barrel": "muzzle_brake",
+  "grip": "none",
+  "underbarrel": "none",
+  "read": [
+   "MUZZLE BRAKE"
+  ],
+  "from": "Striker: Striker__M4__5.7_USG.png",
+  "operator": "Striker",
+  "matches_recording_operator": false
+ }
+}

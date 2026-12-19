@@ -1,0 +1,1031 @@
+{
+ ".44 Mag Semi-Auto": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "3.0x scope (exclusive, pre-attached)"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": "3.0x scope"
+  },
+  "fixed": "3.0x scope (exclusive variant, pre-attached)",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/44-mag-semi-auto",
+   "https://rainbowsix.fandom.com/wiki/.44_Mag_Semi-Auto",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/.44%20mag%20semi-auto.json"
+  ],
+  "notes": "Fandom: pre-attached exclusive 3.0x scope, Under Barrel Laser, no barrel attachments listed. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ ".44 Vendetta": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/44-vendetta",
+   "https://rainbowsix.fandom.com/wiki/Raging_Bull",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/.44%20vendetta.json"
+  ],
+  "notes": "Fandom: only attachment is the laser ('lacks barrel attachments'). SiegeRadar: custom sight only. Laser per hanslhansl. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "1911 TACOPS": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/1911-tacops",
+   "https://rainbowsix.fandom.com/wiki/1911_TACOPS",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/1911%20tacops.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Wiki says recoil is higher than average and recommends the muzzle brake. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "5.7 USG": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://siegeradar.com/weapons/5-7-usg",
+   "https://rainbowsix.fandom.com/wiki/Five-seven",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/5.7%20usg.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Fandom says the Suppressor/Muzzle Brake choice applies to the FBI SWAT/Nokk/Fenrir versions and that Zero's 5.7 USG has the suppressor pre-attached and cannot change muzzle. SiegeRadar lists both barrels without that caveat. Zero's variant is not separate in this tool. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Bailiff 410": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot (handgun variant, pre-attached)"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": "red dot (handgun variant)"
+  },
+  "fixed": "handgun red dot sight (pre-attached)",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/bailiff-410",
+   "https://rainbowsix.fandom.com/wiki/Bailiff_410",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/bailiff%20410.json"
+  ],
+  "notes": "Fandom: permanently attached red dot, laser under barrel, no barrel slot. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Bearing 9": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/bearing-9",
+   "https://rainbowsix.fandom.com/wiki/Bearing_9",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/bearing%209.json",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-preseason-designers-notes"
+  ],
+  "notes": "Fandom: Muzzle Brake, Flash Hider, Compensator, Suppressor, Extended Barrel; laser; no grip slot (listed incompatible with vertical grip). Muzzle brake and extended barrel added Y7S3. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "C75 Auto": {
+  "barrels": [
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/c75-auto",
+   "https://rainbowsix.fandom.com/wiki/C75_Auto",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/c75%20auto.json",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-preseason-designers-notes"
+  ],
+  "notes": "Barrel: Suppressor only (Fandom + SiegeRadar). Laser added in Y7S3 (Ubisoft). Iron sights only, no grip. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "D-50": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "low",
+  "sources": [
+   "https://siegeradar.com/weapons/d-50",
+   "https://rainbowsix.fandom.com/wiki/Desert_Eagle",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/d-50.json",
+   "https://rainbowsix.fandom.com/wiki/Muzzle_Brake"
+  ],
+  "notes": "CONFLICT. Fandom wiki lists Barrel: Suppressor, Muzzle Brake (muzzle brake added to the D-50 in Update 4.2.0, Jun 2019; SDP 9mm listed as compatible on the Muzzle Brake page). SiegeRadar (checked vs Y11S3.2) lists NO barrels, only 'Custom Sight'. No Ubisoft note found that removes them. The Fandom list is used; treat the barrels as unconfirmed. Laser: hanslhansl has_laser true. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Glaive-12": {
+  "barrels": [],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/glaive-12",
+   "https://rainbowsix.fandom.com/wiki/Glaive-12",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/glaive-12.json"
+  ],
+  "notes": "Denari/Valkyrie slug shotgun. No barrel slot. Grips: vertical, angled, horizontal (SiegeRadar + Fandom; hanslhansl has_angled_grip true). No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Gonne-6": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": "none",
+   "sight": null
+  },
+  "fixed": "no attachments possible",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/gonne-6",
+   "https://rainbowsix.fandom.com/wiki/GONNE-6",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/_gonne-6.json"
+  ],
+  "notes": "Fandom: cannot equip any attachment; hanslhansl has_laser false. Single-shot hand cannon. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "GSh-18": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/gsh-18",
+   "https://rainbowsix.fandom.com/wiki/GSh-18",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/gsh-18.json",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-preseason-designers-notes"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Laser added in Y7S3 (Ubisoft); the old Fandom 'laser incompatible' note is outdated. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "ITA12S": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/ita12s",
+   "https://rainbowsix.fandom.com/wiki/ITA12S",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/ita12s.json"
+  ],
+  "notes": "No barrel or grip slot. Sights: SiegeRadar lists Red Dot A-C, Holo A-D, Reflex A-C, Iron Sight; Fandom lists red dot / holo / reflex. Laser per hanslhansl + Fandom. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Keratos .357": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/keratos-357",
+   "https://rainbowsix.fandom.com/wiki/Keratos",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/keratos%20.357.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Revolver; Fandom: same as LFP586 but it can equip a barrel attachment. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "LFP586": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/lfp586",
+   "https://rainbowsix.fandom.com/wiki/LFP586",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/lfp586.json"
+  ],
+  "notes": "Fandom: cannot equip any barrel attachment; laser is the only attachment. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Luison": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": "suppressor",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "custom suppressor (built in, no muzzle choice)",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/lusion",
+   "https://rainbowsix.fandom.com/wiki/PRB92",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/luison.json"
+  ],
+  "notes": "Caveira's PRB92 variant. Fandom: Barrel is a pre-attached Suppressor so no muzzle brake option; Under Barrel laser. SiegeRadar lists no barrels (spelled 'Lusion' there). No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "M45 MEUSOC": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/m45-meusoc",
+   "https://rainbowsix.fandom.com/wiki/M45_MEUSOC",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/m45%20meusoc.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot.  No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Mk1 9mm": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/mk1-9mm",
+   "https://rainbowsix.fandom.com/wiki/Mk1_9mm",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/mk1%209mm.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot.  No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Mk17 CQB": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Magnified A",
+   "Magnified B",
+   "Magnified C",
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://siegeradar.com/weapons/mk17-cqb",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/mk17%20cqb.json"
+  ],
+  "notes": "Blackbeard's assault rifle. In the game it is a PRIMARY weapon (Blackbeard has no secondary slot entry in the workbook) although the input list labels it secondary. SiegeRadar: three magnified sights, red dot/holo/reflex/iron, all five barrels, all three grips; hanslhansl: laser, angled grip and extended barrel true. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "P-10C": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot (handgun variant, pre-attached)"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": "red dot (handgun variant)"
+  },
+  "fixed": "handgun red dot sight (pre-attached; SiegeRadar shows only 'Custom Sight')",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/p-10c",
+   "https://rainbowsix.fandom.com/wiki/P-10C",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/p-10c.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Fandom: red dot is pre-attached. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "P12": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/p12",
+   "https://rainbowsix.fandom.com/wiki/P12",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/p12.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Fandom: the Recruit's P12 has a suppressor preset (a recruit loadout, not the operator default). No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "P226 Mk 25": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/p226-mk-25",
+   "https://rainbowsix.fandom.com/wiki/P226",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/p226%20mk%2025.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot.  No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "P229": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/p229",
+   "https://rainbowsix.fandom.com/wiki/P229",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/p229.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot.  No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "P9": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/p9",
+   "https://rainbowsix.fandom.com/wiki/P9",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/p9.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Muzzle brake was added to the P9 in Update 4.2 (Sep 2016). No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "PMM": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/pmm",
+   "https://rainbowsix.fandom.com/wiki/PMM",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/pmm.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot.  No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "PRB92": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/prb92",
+   "https://rainbowsix.fandom.com/wiki/PRB92",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/prb92.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Not the same as Luison (Caveira's version with built-in suppressor). No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Q-929": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/q-929",
+   "https://rainbowsix.fandom.com/wiki/Q-929",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/q-929.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Wiki says high recoil and recommends the muzzle brake. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Reaper MK2": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://siegeradar.com/weapons/reaper-mk2",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/reaper%20mk2.json",
+   "https://liquipedia.net/rainbowsix/Reaper_MK2"
+  ],
+  "notes": "Added to secondaries around Operation High Stakes (Sep 2025). Only SiegeRadar lists attachments (no extended barrel; consistent with hanslhansl extended_barrel false). No grip evidence (has_angled_grip false). Laser from hanslhansl only. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "RG15": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot (built in)"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": "red dot (built in)"
+  },
+  "fixed": "red dot sight permanently attached",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/rg15",
+   "https://rainbowsix.fandom.com/wiki/RG15",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/rg15.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Fandom: permanently attached red dot; laser is a green variant. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "SDP 9mm": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "low",
+  "sources": [
+   "https://siegeradar.com/weapons/sdp-9mm",
+   "https://rainbowsix.fandom.com/wiki/SDP_9mm",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/sdp%209mm.json",
+   "https://rainbowsix.fandom.com/wiki/Muzzle_Brake"
+  ],
+  "notes": "CONFLICT. Fandom wiki lists Barrel: Suppressor, Muzzle Brake (muzzle brake added to the D-50 in Update 4.2.0, Jun 2019; SDP 9mm listed as compatible on the Muzzle Brake page). SiegeRadar (checked vs Y11S3.2) lists NO barrels, only 'Custom Sight'. No Ubisoft note found that removes them. The Fandom list is used; treat the barrels as unconfirmed. Laser: hanslhansl has_laser true. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "SMG-11": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://siegeradar.com/weapons/smg-11",
+   "https://rainbowsix.fandom.com/wiki/MAC-11",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/smg-11.json",
+   "https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2vKaDckg5VPV1ViA4p8KM/y7s3-preseason-designers-notes",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3645049507"
+  ],
+  "notes": "SiegeRadar lists all five barrels, all three grips and selectable sights. Y7S3 (Ubisoft) added muzzle brake and angled grip; hanslhansl lists an extended-barrel damage table, laser and angled grip. Fandom: 'unlike the SMG-11, the SMG-12 cannot equip barrel attachments', so SMG-11 has barrels. A Steam guide recommends Muzzle Brake + Vertical Grip. Flash hider/compensator/suppressor only from SiegeRadar. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "SMG-12": {
+  "barrels": [],
+  "grips": [
+   "vertical_grip",
+   "angled_grip",
+   "horizontal_grip"
+  ],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": "suppressor",
+   "grip": null,
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "integrated suppressor (no barrel choice)",
+  "confidence": "medium",
+  "sources": [
+   "https://siegeradar.com/weapons/smg-12",
+   "https://rainbowsix.fandom.com/wiki/SMG-12",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/smg-12.json",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3645049507"
+  ],
+  "notes": "Fandom: cannot equip barrel attachments because of its integrated suppressor; only grips and laser. SiegeRadar: sights + 3 grips, no barrels. hanslhansl: laser and angled grip true. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "SPSMG9": {
+  "barrels": [
+   "flash_hider",
+   "compensator",
+   "muzzle_brake",
+   "suppressor",
+   "extended_barrel"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "medium",
+  "sources": [
+   "https://siegeradar.com/weapons/spsmg9",
+   "https://rainbowsix.fandom.com/wiki/MP9",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/spsmg9.json",
+   "https://www.dexerto.com/rainbow-six/rainbow-six-operation-brutal-swarm-patch-notes-y7s3-1910942/"
+  ],
+  "notes": "Ubisoft Y7S3 added compensator and muzzle brake; hanslhansl has an extended-barrel damage table; SiegeRadar and the Fandom MP9 table list all five barrels (flash hider and suppressor only from those two). Listed incompatible with vertical grip, no grips on SiegeRadar. Old Fandom text says it had a built-in sight; SiegeRadar lists selectable optics. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "Super Shorty": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Red Dot A",
+   "Red Dot B",
+   "Red Dot C",
+   "Holo A",
+   "Holo B",
+   "Holo C",
+   "Holo D",
+   "Reflex A",
+   "Reflex B",
+   "Reflex C",
+   "Iron Sight"
+  ],
+  "default": {
+   "barrel": "none",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/super-shorty",
+   "https://rainbowsix.fandom.com/wiki/Super_Shorty",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/super%20shorty.json"
+  ],
+  "notes": "No barrel or grip slot. Sights: SiegeRadar lists Red Dot A-C, Holo A-D, Reflex A-C, Iron Sight; Fandom lists red dot / holo / reflex. Laser per hanslhansl + Fandom. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "TACIT .45": {
+  "barrels": [],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Reflex (integrated)"
+  ],
+  "default": {
+   "barrel": "suppressor",
+   "grip": "none",
+   "underbarrel": null,
+   "sight": "reflex (integrated)"
+  },
+  "fixed": "integrated suppressor and integrated reflex sight",
+  "confidence": "medium",
+  "sources": [
+   "https://siege.gg/news/operation-silent-hunt-designers-notes-solid-snake-released-operator-balancing-changes-and-more",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/tacit%20.45.json"
+  ],
+  "notes": "Solid Snake's pistol, added Y11S1 (Silent Hunt, 2026). siege.gg: integrated suppressor and reflex sight. Laser: only hanslhansl (has_laser true). Not on Fandom or SiegeRadar at the time of checking, and no Ubisoft 'Available Attachments' list was found. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ },
+ "USP40": {
+  "barrels": [
+   "muzzle_brake",
+   "suppressor"
+  ],
+  "grips": [],
+  "underbarrels": [
+   "laser"
+  ],
+  "sights": [
+   "Custom Sight"
+  ],
+  "default": {
+   "barrel": null,
+   "grip": "none",
+   "underbarrel": null,
+   "sight": null
+  },
+  "fixed": "",
+  "confidence": "high",
+  "sources": [
+   "https://siegeradar.com/weapons/usp40",
+   "https://rainbowsix.fandom.com/wiki/USP",
+   "https://github.com/hanslhansl/rainbow-six-siege-weapon-statistics/blob/main/weapons/usp40.json"
+  ],
+  "notes": "Barrel list: SiegeRadar (checked vs Y11S3.2) and the Fandom wiki agree (Suppressor, Muzzle Brake). Laser: hanslhansl dataset (has_laser true, Y11S3.3) and Fandom. No grip slot. Fandom English page says it 'normally uses' high-capacity mag or suppressor; the French page and SiegeRadar list suppressor + muzzle brake. No source found for what the loadout screen equips by default; default fields are null unless the attachment is built in."
+ }
+}
