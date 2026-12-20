@@ -98,6 +98,11 @@ SECTIONS = (
          "Watches the crosshair drift during a spray and corrects in real time so late shots stay on target. "
          "Needs the ammo detector on (it uses the HUD baseline).",
          {"key": "closed_loop_gain", "lo": 0, "hi": 100, "suffix": "%", "label": "correction strength"}),
+        ("stop_at_bullets_left", "Stop counter when low on ammo",
+         "When the ammo detector reads at or below the chosen bullet count, the counter stops firing until "
+         "reload. Useful for conserving mag awareness - you feel the last few shots naturally. Requires the "
+         "ammo detector to be on.",
+         {"key": "stop_bullets_threshold", "lo": 1, "hi": 30, "suffix": " bullets left", "label": "stop at"}),
     ]),
     ("LEARNING", [
         ("learn_from_sprays", "Learn from your sprays",
@@ -428,6 +433,7 @@ class SettingsDialog(QDialog):
         "ramp_up", "jitter", "strict_safety", "burst_detect", "status_chip", "smoothness",
         "continuous_glide", "glide_lead_ms", "jitter_pct", "burst_shots",
         "auto_gun_detect", "closed_loop", "closed_loop_gain", "learn_from_sprays", "learn_rate",
+        "stop_at_bullets_left", "stop_bullets_threshold",
     )
 
     def _export_profile(self):
@@ -638,6 +644,8 @@ class MainWindow(QWidget):
         from .ammo import ammo as _ammo
         _ammo().set_log(self._log)
         _ammo().enabled = bool(self.s.get("ammo_detector"))
+        _ammo().stop_at_low = bool(self.s.get("stop_at_bullets_left")) and _ammo().enabled
+        _ammo().stop_threshold = max(0, int(self.s.get("stop_bullets_threshold", 5)))
         if _ammo().enabled:
             _ammo().start()
         from .closedloop import closedloop as _cl
@@ -752,6 +760,8 @@ class MainWindow(QWidget):
                 _ammo().start()
             else:
                 _ammo().stop()
+        _ammo().stop_at_low = bool(self.s.get("stop_at_bullets_left")) and _ammo().enabled
+        _ammo().stop_threshold = max(0, int(self.s.get("stop_bullets_threshold", 5)))
         from .closedloop import closedloop as _cl
         _cl().enabled = bool(self.s.get("closed_loop"))
         _cl().gain = max(0.0, min(1.0, int(self.s.get("closed_loop_gain", 50)) / 100.0))

@@ -195,6 +195,8 @@ DEFAULTS = {
     "auto_gun_detect": False,     # read the gun icon from the HUD and auto-set primary/secondary
     "closed_loop": False,         # measure crosshair drift during a spray and correct in real time
     "closed_loop_gain": 50,       # 0-100: how aggressively to apply the correction (0 off, 100 full)
+    "stop_at_bullets_left": False,  # only works with ammo_detector on - stop firing counter at N bullets left
+    "stop_bullets_threshold": 5,    # N bullets - counter stops when ammo <= this
     # Learning
     "learn_from_sprays": False,   # after each spray, nudge the gun's per-gun gain toward zero drift
     "learn_rate": 20,             # 0-100: fraction of the measured error to apply per spray

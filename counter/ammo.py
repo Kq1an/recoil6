@@ -207,6 +207,8 @@ class AmmoTracker:
         self._stop = threading.Event()
         self._th = None
         self.enabled = False                          # set by the app from the user setting
+        self.stop_at_low = False                      # stop counter when ammo <= stop_threshold
+        self.stop_threshold = 0                       # bullets
         self._reader = None
         self._roi = _scaled_roi()
         self._log = lambda msg: None
@@ -247,15 +249,23 @@ class AmmoTracker:
 
     # -- queries the engine uses -----------------------------------------------
     def firing_ok(self):
-        """Engine asks this before firing counter-pulls.  Returns True when we have no reason to hold off."""
+        """Engine asks this before firing counter-pulls.  Returns True when we have no reason to hold off.
+
+        Holds off when:
+         * detector enabled and dry (mag read 0 and not yet reloaded)
+         * detector enabled and low-ammo stop is on and the current read is at/below the threshold
+        """
         if not self.enabled or not _AMMO_OK:
             return True
         with self._lock:
-            # Never-read state: can't tell, so allow (the ammo tracker is a stop-signal, not a start-signal)
             if self._current is None:
                 return True
-            # Stale read (couldn't read for a while): trust whatever we last decided
-            return not self._dry
+            if self._dry:
+                return False
+            # low-ammo stop (user-tunable via settings); only honour when the threshold is set > 0
+            if self.stop_at_low and self._current <= self.stop_threshold:
+                return False
+            return True
 
     def status_text(self):
         """One short string the READY page shows."""
@@ -269,6 +279,8 @@ class AmmoTracker:
             label = f"{self._current}"
             if self._dry:
                 label += "  ·  DRY (holding)"
+            elif self.stop_at_low and self._current <= self.stop_threshold:
+                label += f"  ·  LOW (holding at \u2264{self.stop_threshold})"
             return label
 
     # -- main loop -------------------------------------------------------------
