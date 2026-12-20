@@ -14,3 +14,15 @@ $a = @("--noconfirm","--clean","--onefile","--windowed","--name","R6 Counter","-
 foreach ($m in $excl) { $a += @("--exclude-module",$m) }
 python -m PyInstaller @a run_counter.py
 Write-Host "Built:" (Resolve-Path "dist\R6 Counter.exe")
+
+# Also refresh pico-firmware.zip so installer picks up the latest
+Compress-Archive -Path pico\boot.py,pico\code.py,pico\README.md -DestinationPath dist\pico-firmware.zip -Force
+
+# Build the Inno Setup installer if ISCC is available
+$iscc = Get-ChildItem "C:\Program Files*\Inno Setup *\ISCC.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+if ($iscc) {
+    & $iscc.FullName installer.iss
+    Write-Host "Installer:" (Resolve-Path "dist\installer\R6CounterSetup.exe")
+} else {
+    Write-Host "Inno Setup not found - skipping installer build (install from https://jrsoftware.org/isdl.php)"
+}
