@@ -23,7 +23,7 @@ except Exception:
     list_ports = None
 
 
-CIRCUITPYTHON_VIDS = (0x239a, 0x2e8a)                        # Adafruit, Raspberry Pi
+CIRCUITPYTHON_VIDS = (0x239a, 0x2e8a, 0x2886)                # Adafruit, Raspberry Pi, Seeed
 BAUD = 250000
 RECONNECT_INTERVAL = 0.05                                    # retry every 50 ms when disconnected
 WRITE_TIMEOUT = 0.003                                        # 3 ms budget per move - keeps engine thread un-blocked
