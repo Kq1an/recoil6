@@ -35,7 +35,8 @@ class Pico:
     def __init__(self):
         self._lock = threading.Lock()                        # protects _port, _port_name, _serial_id
         self._port = None                                    # serial.Serial instance or None
-        self._port_name = ""                                 # "COM7" or ""
+        self._port_name = ""                                 # "COM7" or "" - current session
+        self._last_good_port = ""                            # sticky: COM name we last succeeded on, survives disconnects
         self._serial_id = ""                                 # USB serial number of the connected Pico
         self._last_try = 0.0
         self._last_ping = 0.0
@@ -71,18 +72,30 @@ class Pico:
         return [(p.device, getattr(p, "serial_number", "") or "")
                 for p in list_ports.comports() if (p.vid or 0) in CIRCUITPYTHON_VIDS]
 
-    def _find_port(self, prefer_serial_id=""):
+    def _find_port(self, prefer_serial_id="", prefer_device=""):
         """Find a Pico's DATA serial port.  Returns (device, serial_number) or ('', '').
 
         A CircuitPython board exposes TWO serial ports with the same VID/PID - the REPL console and
         our data port.  We ping each: the data port answers 'OK' because our code.py is listening on
-        it, the console doesn't.  prefer_serial_id (if given) tries that board first.
+        it, the console doesn't.  prefer_device (if given) is tried FIRST and alone - if it answers
+        we skip the other port to avoid poking CircuitPython's REPL which can nudge its internal
+        state.  prefer_serial_id biases the search when the device name has changed.
         """
         if serial is None:
             return ("", "")
         cands = self._candidates()
+        # fast path: last-known-good port still enumerated and still responding -> done.  No side-effects
+        # on the REPL port, keepalive stays cheap, no flakiness from probing both every time.
+        if prefer_device:
+            for dev, sn in cands:
+                if dev == prefer_device and self._ping(dev):
+                    return (dev, sn)
+        # full scan: try the data port of the known board first by serial number, then anything else.
+        # Higher COM number first - CircuitPython tends to put the data port second in enumeration order.
         if prefer_serial_id:
-            cands.sort(key=lambda c: 0 if c[1] == prefer_serial_id else 1)
+            cands.sort(key=lambda c: (0 if c[1] == prefer_serial_id else 1, -int(c[0][3:] or 0)))
+        else:
+            cands.sort(key=lambda c: -int(c[0][3:] or 0))
         for dev, sn in cands:
             if self._ping(dev):
                 return (dev, sn)
@@ -120,7 +133,7 @@ class Pico:
         if serial is None:
             return False
         was = self._port_name
-        dev, sn = self._find_port(prefer_serial_id=self._serial_id)
+        dev, sn = self._find_port(prefer_serial_id=self._serial_id, prefer_device=self._last_good_port)
         if not dev:
             if was:
                 self._log(f"Pico disconnected (was {was})")
@@ -129,6 +142,7 @@ class Pico:
         try:
             self._port = serial.Serial(dev, BAUD, timeout=0.05, write_timeout=WRITE_TIMEOUT)
             self._port_name = dev
+            self._last_good_port = dev                       # sticky so fast path uses it on reconnect
             self._serial_id = sn                             # remember so a COM rename doesn't lose us
             self._last_ping = now
             tag = f" (serial {sn})" if sn else ""
