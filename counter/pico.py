@@ -180,18 +180,17 @@ class Pico:
 
     # -- the one call the engine uses ----------------------------------------------------------
     def move(self, dx, dy):
-        """Accumulate (dx, dy) and send one 'M dx dy' packet to the Pico at most every BATCH_INTERVAL.
-        The engine sends per-ms deltas; the serial link can't do 1 kHz of 15-byte packets, so we coalesce
-        and let the Pico's HID stream carry the burst.  Returns True on queued/sent, False on genuine drop."""
+        """Send (dx, dy) to the Pico immediately, matching mouse_event's per-tick delivery.
+        If the serial write buffer is full we accumulate the deltas and retry on the next call so no
+        counts are dropped - the engine's per-tick cadence (1-2 ms) is already a natural rate limit.
+        Chunks >100 counts/axis to one HID report per packet so the Pico never queues up more than one.
+        """
         if dx == 0 and dy == 0:
             return True
         with self._lock:
             self._pending_dx += int(dx)
             self._pending_dy += int(dy)
-            now = time.monotonic()
-            if now - self._last_flush < BATCH_INTERVAL:
-                return True                                   # queued - will go out on the next flush tick
-            return self._flush_locked(now)
+            return self._flush_locked()
 
     def _flush_locked(self, now=None):
         """Flush pending deltas.  Caller holds self._lock.
