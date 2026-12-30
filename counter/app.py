@@ -1,4 +1,4 @@
-"""R6 Counter - main window, setup dialog, entry point."""
+"""recoil6 - main window, setup dialog, entry point."""
 import ctypes
 import sys
 import threading
@@ -238,7 +238,14 @@ class SettingsDialog(QDialog):
         self.hy = spin(1, 100, 10)
         sens_row("SENSITIVITY", "Horizontal / vertical, as in Siege.", self.hx, self.hy)
         self.ads = spin(1, 200, 50)
-        sens_row("ADS SENSITIVITY", "Siege's aiming value (1x sights).", self.ads)
+        sens_row("ADS SENSITIVITY  (1x)", "Siege's aiming value for red dots / holo / iron sights.", self.ads)
+        # Per-zoom ADS (Siege's Advanced ADS lets you set a different mouse value for scopes).  Leave 0 to use
+        # the 1x value for that zoom.  The 2.5x covers Magnified scopes; 3.5x covers Telescopic scopes.
+        _zoom = s.get("ads_zoom") or {}
+        self.ads_25 = spin(0, 200, float(_zoom.get("2.5", 0) or 0), 0, 1, "USE 1x")
+        sens_row("ADS SENSITIVITY  (2.5x)", "For Magnified scopes.  Leave blank to use the 1x value.", self.ads_25)
+        self.ads_35 = spin(0, 200, float(_zoom.get("3.5", 0) or 0), 0, 1, "USE 1x")
+        sens_row("ADS SENSITIVITY  (3.5x)", "For Telescopic scopes.  Leave blank to use the 1x value.", self.ads_35)
         self.result = lab("", T.body(14, True), T.GOOD, wrap=True)
         self.result.setContentsMargins(22, 6, 22, 0)
         self.result.setMinimumHeight(40)
@@ -399,6 +406,11 @@ class SettingsDialog(QDialog):
             w.setValue(v[k])
             w.blockSignals(False)
         self.extra = {"msu": v["msu"], "ads_mu": v["ads_mu"], "ads_zoom": v.get("ads_zoom") or {}}
+        # push per-zoom values into the editable spinboxes (0 = fall back to 1x)
+        for sp, key in ((self.ads_25, "2.5"), (self.ads_35, "3.5")):
+            sp.blockSignals(True)
+            sp.setValue(float((self.extra["ads_zoom"] or {}).get(key, 0) or 0))
+            sp.blockSignals(False)
         self.res.setText(f"{v['res_w']} x {v['res_h']}")
         note = "Filled in from your Siege settings. Only the DPI is up to you."
         if v["ads_specific"]:
@@ -482,10 +494,22 @@ class SettingsDialog(QDialog):
             QMessageBox.warning(self, "Import failed", str(ex))
             self.app._log(f"import failed: {ex}")
 
+    def _collect_ads_zoom(self):
+        """Merge the user-entered per-zoom ADS spinboxes back into the ads_zoom dict.  Blank (0) = fall back to 1x."""
+        z = dict(self.extra.get("ads_zoom") or {})
+        for key, sp in (("2.5", self.ads_25), ("3.5", self.ads_35)):
+            v = float(sp.value() or 0)
+            if v > 0:
+                z[key] = v
+            else:
+                z.pop(key, None)
+        return z
+
     def _save(self):
         a, r = self.app, self._calc()
         a.s.update({"dpi": int(self.dpi.value()), "hip_x": self.hx.value(), "hip_y": self.hy.value(), "ads": self.ads.value(),
-                    "msu": self.extra["msu"], "ads_mu": self.extra["ads_mu"], "ads_zoom": self.extra.get("ads_zoom") or {},
+                    "msu": self.extra["msu"], "ads_mu": self.extra["ads_mu"],
+                    "ads_zoom": self._collect_ads_zoom(),
                     "res": self.res.text(), "deg_per_count_x": r["ads"][0], "deg_per_count_y": r["ads"][1],
                     "hip_dpc_x": r["hip"][0], "hip_dpc_y": r["hip"][1], "calib_quality": "from Siege settings",
                     "strength": self.master.value(), "smoothness": self.smooth.value()})
@@ -506,7 +530,7 @@ class LogWindow(QDialog):
     def __init__(self, app):
         super().__init__(app)
         self.app = app
-        self.setWindowTitle("R6 Counter - Log")
+        self.setWindowTitle("recoil6 - Log")
         self.setMinimumSize(900, 600)
         self.resize(1100, 720)
         self.setStyleSheet("QDialog { background: #1c222e; }"
@@ -603,7 +627,7 @@ class MainWindow(QWidget):
         self.side = settings["side"]
         self.op = settings["operator"]
         self.slot = settings["slot"]
-        self.setWindowTitle("R6 Counter")
+        self.setWindowTitle("recoil6")
         self.setMinimumSize(1150, 760)                       # layouts enforce the absolute floor
         geo = settings.get("win_geometry")
         if isinstance(geo, list) and len(geo) == 4 and all(isinstance(n, (int, float)) for n in geo):
@@ -666,7 +690,7 @@ class MainWindow(QWidget):
                 self._log(f"learn: {weapon} gain {old:.3f} -> {new:.3f} (step {step:+.3f})")
                 save_settings(self.s)
         _set_hook(_learn)
-        self._log(f"--- R6 Counter started: {self.op} / slot {self.slot} / master {self.s['strength']}% / "
+        self._log(f"--- recoil6 started: {self.op} / slot {self.slot} / master {self.s['strength']}% / "
                   f"deg per count aiming {self.dpc[0]}")
         self._log("   " + self.engine.describe_setup())
         self._log(f"   mouse input route: {W.input_route()}")
@@ -1072,7 +1096,7 @@ class MainWindow(QWidget):
         self.engine.enabled = False
         self.engine.stop()
         save_settings(self.s)
-        self._log("--- R6 Counter closed")
+        self._log("--- recoil6 closed")
         from . import single
         single.release()
         super().closeEvent(ev)
