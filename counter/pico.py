@@ -180,10 +180,12 @@ class Pico:
 
     # -- the one call the engine uses ----------------------------------------------------------
     def move(self, dx, dy):
-        """Send (dx, dy) to the Pico immediately, matching mouse_event's per-tick delivery.
-        If the serial write buffer is full we accumulate the deltas and retry on the next call so no
-        counts are dropped - the engine's per-tick cadence (1-2 ms) is already a natural rate limit.
-        Chunks >100 counts/axis to one HID report per packet so the Pico never queues up more than one.
+        """Send (dx, dy) to the Pico, matching mouse_event's per-tick behaviour.
+
+        The Pico firmware accumulates deltas internally and fires HID reports as the host polls, so there's
+        no need to batch on this side - we just forward each tick's delta.  write_timeout=0 means a full
+        kernel buffer raises SerialTimeoutException immediately; we push the delta onto a pending counter
+        and retry next tick so nothing's ever dropped.
         """
         if dx == 0 and dy == 0:
             return True
@@ -193,47 +195,31 @@ class Pico:
             return self._flush_locked()
 
     def _flush_locked(self, now=None):
-        """Flush pending deltas.  Caller holds self._lock.
-
-        Chunks so neither axis exceeds MAX_BATCH_COUNTS per packet - this keeps the Pico from
-        queuing more than one HID report's worth of motion at a time, which is what made the
-        serial buffer back up and stall the host.
-        """
+        """Flush whatever's pending in one serial write.  Caller holds self._lock."""
         if self._pending_dx == 0 and self._pending_dy == 0:
             return True
         if not self._ensure_open():
             return False
-        self._last_flush = now or time.monotonic()
-        # Take one chunk off the pending counter.  Anything we can't fit in this packet stays pending.
         dx = self._pending_dx
         dy = self._pending_dy
-        if abs(dx) > MAX_BATCH_COUNTS:
-            dx = MAX_BATCH_COUNTS if dx > 0 else -MAX_BATCH_COUNTS
-        if abs(dy) > MAX_BATCH_COUNTS:
-            dy = MAX_BATCH_COUNTS if dy > 0 else -MAX_BATCH_COUNTS
-        self._pending_dx -= dx
-        self._pending_dy -= dy
-        if dx == 0 and dy == 0:
-            return True
         try:
-            # write_timeout=0 is non-blocking; a full buffer raises SerialTimeoutException immediately
-            # instead of parking the engine thread.  We push the chunk back and try again next tick.
             self._port.write(f"M {dx} {dy}\n".encode("ascii"))
+            self._pending_dx = 0
+            self._pending_dy = 0
+            self._last_flush = now or time.monotonic()
             return True
         except Exception as ex:
-            self._pending_dx += dx
-            self._pending_dy += dy
             serial_timeout = getattr(serial, "SerialTimeoutException", Exception) if serial else Exception
             if isinstance(ex, serial_timeout):
                 # buffer-full is normal under a hot spray - the Pico is just mid-HID-report.  Silent
-                # retry; no log spam, no port teardown.
+                # retry next tick; the deltas stay in self._pending_dx/dy.
                 return False
             self._log(f"Pico write failed on {self._port_name}: {ex} - will reconnect")
             self._close_port()
             return False
 
     def flush(self):
-        """Engine can call this once per tick to drain any pending batch regardless of interval."""
+        """Engine can call this to drain any pending counters that a prior write timeout left behind."""
         with self._lock:
             if self._pending_dx or self._pending_dy:
                 self._flush_locked()
