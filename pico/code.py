@@ -82,5 +82,6 @@ while True:
                     serial.write(b"OK\n")
             except Exception as ex:
                 serial.write(b"ERR " + str(ex).encode("ascii", "ignore") + b"\n")
-    else:
-        time.sleep(0.0005)
+    # No idle sleep: the tight loop lets us drain the serial buffer as fast as USB CDC delivers it,
+    # which keeps the host's serial write from ever blocking under a burst.  CPU cost is negligible
+    # on the RP2350 - CircuitPython yields naturally between loop iterations.

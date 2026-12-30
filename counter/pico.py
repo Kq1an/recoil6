@@ -26,8 +26,11 @@ except Exception:
 CIRCUITPYTHON_VIDS = (0x239a, 0x2e8a, 0x2886)                # Adafruit, Raspberry Pi, Seeed
 BAUD = 250000
 RECONNECT_INTERVAL = 0.05                                    # retry every 50 ms when disconnected
-WRITE_TIMEOUT = 0.050                                        # 50 ms - USB CDC is bursty, 3 ms was too tight
-BATCH_INTERVAL = 0.008                                       # coalesce deltas into one serial write per 8 ms (~125 Hz)
+WRITE_TIMEOUT = 0.0                                          # non-blocking write: a full buffer skips this tick (we'll
+                                                             # catch up next tick) rather than stalling the engine thread
+BATCH_INTERVAL = 0.004                                       # 4 ms (~250 Hz) - smaller, snappier batches
+MAX_BATCH_COUNTS = 100                                       # one HID report caps at 127; send smaller batches so the
+                                                             # Pico never has a queued HID backlog growing underneath us
 KEEPALIVE_INTERVAL = 600.0                                   # 10 min between silent ping checks
 KEEPALIVE_REPLY_TIMEOUT = 0.5                                # a dead Pico should answer within 500 ms
 
@@ -191,26 +194,40 @@ class Pico:
             return self._flush_locked(now)
 
     def _flush_locked(self, now=None):
-        """Flush pending deltas.  Caller holds self._lock."""
+        """Flush pending deltas.  Caller holds self._lock.
+
+        Chunks so neither axis exceeds MAX_BATCH_COUNTS per packet - this keeps the Pico from
+        queuing more than one HID report's worth of motion at a time, which is what made the
+        serial buffer back up and stall the host.
+        """
         if self._pending_dx == 0 and self._pending_dy == 0:
             return True
         if not self._ensure_open():
             return False
-        dx, dy = self._pending_dx, self._pending_dy
-        self._pending_dx = 0
-        self._pending_dy = 0
         self._last_flush = now or time.monotonic()
+        # Take one chunk off the pending counter.  Anything we can't fit in this packet stays pending.
+        dx = self._pending_dx
+        dy = self._pending_dy
+        if abs(dx) > MAX_BATCH_COUNTS:
+            dx = MAX_BATCH_COUNTS if dx > 0 else -MAX_BATCH_COUNTS
+        if abs(dy) > MAX_BATCH_COUNTS:
+            dy = MAX_BATCH_COUNTS if dy > 0 else -MAX_BATCH_COUNTS
+        self._pending_dx -= dx
+        self._pending_dy -= dy
+        if dx == 0 and dy == 0:
+            return True
         try:
+            # write_timeout=0 is non-blocking; a full buffer raises SerialTimeoutException immediately
+            # instead of parking the engine thread.  We push the chunk back and try again next tick.
             self._port.write(f"M {dx} {dy}\n".encode("ascii"))
             return True
         except Exception as ex:
-            # one write fail is usually a transient buffer-full; don't tear down the port.  Push the
-            # deltas back onto the pending counter so the next flush retries them.
             self._pending_dx += dx
             self._pending_dy += dy
             serial_timeout = getattr(serial, "SerialTimeoutException", Exception) if serial else Exception
             if isinstance(ex, serial_timeout):
-                self._log(f"Pico write timeout on {self._port_name} ({dx:+d},{dy:+d}) - retrying next tick")
+                # buffer-full is normal under a hot spray - the Pico is just mid-HID-report.  Silent
+                # retry; no log spam, no port teardown.
                 return False
             self._log(f"Pico write failed on {self._port_name}: {ex} - will reconnect")
             self._close_port()
