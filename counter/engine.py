@@ -496,6 +496,8 @@ class Engine:
                     self._glide_pump(now)
                 elif self._segs:
                     self._pump(now)
+                # drain any batched Pico deltas so nothing sits in the queue at spray end
+                _pico_ref().flush()
                 prev = cur
                 # faster tick when the glide is active: 1 ms vs 2 ms, so the glide samples at its real resolution
                 time.sleep(0.001 if self._glide else 0.002)

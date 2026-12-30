@@ -26,7 +26,8 @@ except Exception:
 CIRCUITPYTHON_VIDS = (0x239a, 0x2e8a, 0x2886)                # Adafruit, Raspberry Pi, Seeed
 BAUD = 250000
 RECONNECT_INTERVAL = 0.05                                    # retry every 50 ms when disconnected
-WRITE_TIMEOUT = 0.003                                        # 3 ms budget per move - keeps engine thread un-blocked
+WRITE_TIMEOUT = 0.050                                        # 50 ms - USB CDC is bursty, 3 ms was too tight
+BATCH_INTERVAL = 0.008                                       # coalesce deltas into one serial write per 8 ms (~125 Hz)
 KEEPALIVE_INTERVAL = 600.0                                   # 10 min between silent ping checks
 KEEPALIVE_REPLY_TIMEOUT = 0.5                                # a dead Pico should answer within 500 ms
 
@@ -38,6 +39,9 @@ class Pico:
         self._port_name = ""                                 # "COM7" or "" - current session
         self._last_good_port = ""                            # sticky: COM name we last succeeded on, survives disconnects
         self._serial_id = ""                                 # USB serial number of the connected Pico
+        self._pending_dx = 0                                 # accumulated deltas, flushed every BATCH_INTERVAL
+        self._pending_dy = 0
+        self._last_flush = 0.0
         self._last_try = 0.0
         self._last_ping = 0.0
         self._log = lambda msg: None                         # set by the app
@@ -173,21 +177,50 @@ class Pico:
 
     # -- the one call the engine uses ----------------------------------------------------------
     def move(self, dx, dy):
-        """Send 'M dx dy' to the Pico.  Returns True if the bytes went to the Pico, False otherwise."""
+        """Accumulate (dx, dy) and send one 'M dx dy' packet to the Pico at most every BATCH_INTERVAL.
+        The engine sends per-ms deltas; the serial link can't do 1 kHz of 15-byte packets, so we coalesce
+        and let the Pico's HID stream carry the burst.  Returns True on queued/sent, False on genuine drop."""
         if dx == 0 and dy == 0:
             return True
         with self._lock:
-            if not self._ensure_open():
+            self._pending_dx += int(dx)
+            self._pending_dy += int(dy)
+            now = time.monotonic()
+            if now - self._last_flush < BATCH_INTERVAL:
+                return True                                   # queued - will go out on the next flush tick
+            return self._flush_locked(now)
+
+    def _flush_locked(self, now=None):
+        """Flush pending deltas.  Caller holds self._lock."""
+        if self._pending_dx == 0 and self._pending_dy == 0:
+            return True
+        if not self._ensure_open():
+            return False
+        dx, dy = self._pending_dx, self._pending_dy
+        self._pending_dx = 0
+        self._pending_dy = 0
+        self._last_flush = now or time.monotonic()
+        try:
+            self._port.write(f"M {dx} {dy}\n".encode("ascii"))
+            return True
+        except Exception as ex:
+            # one write fail is usually a transient buffer-full; don't tear down the port.  Push the
+            # deltas back onto the pending counter so the next flush retries them.
+            self._pending_dx += dx
+            self._pending_dy += dy
+            serial_timeout = getattr(serial, "SerialTimeoutException", Exception) if serial else Exception
+            if isinstance(ex, serial_timeout):
+                self._log(f"Pico write timeout on {self._port_name} ({dx:+d},{dy:+d}) - retrying next tick")
                 return False
-            try:
-                # one tiny packet - 10-15 bytes.  flush() returns as soon as the bytes are in the kernel
-                # driver's buffer; the Pico drains them off USB CDC (several hundred KB/s capacity).
-                self._port.write(f"M {int(dx)} {int(dy)}\n".encode("ascii"))
-                return True
-            except (serial.SerialTimeoutException if serial else Exception, Exception) as ex:
-                self._log(f"Pico write failed on {self._port_name}: {ex} - will reconnect")
-                self._close_port()
-                return False
+            self._log(f"Pico write failed on {self._port_name}: {ex} - will reconnect")
+            self._close_port()
+            return False
+
+    def flush(self):
+        """Engine can call this once per tick to drain any pending batch regardless of interval."""
+        with self._lock:
+            if self._pending_dx or self._pending_dy:
+                self._flush_locked()
 
     # -- keepalive --------------------------------------------------------------------------------
     def _keepalive_loop(self):

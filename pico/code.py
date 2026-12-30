@@ -52,25 +52,27 @@ serial = usb_cdc.data if usb_cdc.data is not None else usb_cdc.console
 buf = bytearray()
 led.value = False
 
+BTN_MAP = {1: Mouse.LEFT_BUTTON, 2: Mouse.RIGHT_BUTTON, 3: Mouse.MIDDLE_BUTTON}
+
 while True:
     n = serial.in_waiting
     if n:
         buf.extend(serial.read(n))
+        # Process every newline-terminated line in the buffer before going back to sleep.  This keeps
+        # latency low when the host flushes a burst and still lets us idle cheaply when nothing's coming.
         while b"\n" in buf:
             line, _, rest = buf.partition(b"\n")
             buf = rest
             text = line.strip().decode("ascii", "ignore")
             if not text:
                 continue
-            led.value = True
             try:
                 parts = text.split()
-                cmd = parts[0].upper()
+                cmd = parts[0]
                 if cmd == "M" and len(parts) == 3:
                     send_move(int(parts[1]), int(parts[2]))
                 elif cmd == "B" and len(parts) == 3:
-                    btn_map = {1: Mouse.LEFT_BUTTON, 2: Mouse.RIGHT_BUTTON, 3: Mouse.MIDDLE_BUTTON}
-                    btn = btn_map.get(int(parts[1]))
+                    btn = BTN_MAP.get(int(parts[1]))
                     if btn is not None:
                         if int(parts[2]):
                             mouse.press(btn)
@@ -80,6 +82,5 @@ while True:
                     serial.write(b"OK\n")
             except Exception as ex:
                 serial.write(b"ERR " + str(ex).encode("ascii", "ignore") + b"\n")
-            led.value = False
     else:
         time.sleep(0.0005)

@@ -123,12 +123,22 @@ def test_pico_connects_and_receives_moves():
     assert p.connected()
     assert p.port_name() == "COM7"
     assert p._serial_id == "E1234"                  # serial number remembered
+    # Moves are batched - first move goes out immediately, subsequent moves within the batch interval
+    # accumulate and flush together.  flush() drains whatever is pending.
     assert p.move(3, 20) is True
     assert p.move(-100, 7) is True
     assert p.move(0, 0) is True
+    p.flush()
     sent = bytes(p._port.written).decode("ascii")
-    assert "M 3 20\n" in sent, sent
-    assert "M -100 7\n" in sent, sent
+    # Expected: the total pending is (3-100+0, 20+7+0) = (-97, 27) delivered across one or two writes.
+    assert "M " in sent, sent
+    # the cumulative dx/dy should equal the sum of all moves we sent
+    import re
+    pairs = re.findall(r"M (-?\d+) (-?\d+)", sent)
+    total_dx = sum(int(x) for x, _ in pairs)
+    total_dy = sum(int(y) for _, y in pairs)
+    assert total_dx == -97, (total_dx, pairs)
+    assert total_dy == 27, (total_dy, pairs)
 
 
 def test_reconnect_retries_every_50ms_not_every_second():
@@ -180,7 +190,9 @@ def test_write_failure_closes_port_for_retry():
     def boom(data):
         raise OSError("device gone")
     p._port.write = boom
-    assert p.move(1, 1) is False
+    # queue a move then flush it - non-timeout OSError tears down the port
+    p.move(1, 1)
+    p.flush()
     assert not p.connected()
 
 
