@@ -83,9 +83,6 @@ SECTIONS = (
     ("SAFETY", [
         ("strict_safety", "Strict fail-safe",
          "Refuses to counter unless the Pico HID bridge is connected AND the ammo detector is running.", None),
-        ("extreme_tuning", "Extreme tuning range",
-         "Opens PULL DOWN to 500% and END OF SPRAY to ±400%. For stubborn guns; very high values yank the aim.",
-         None),
     ]),
     ("SCREEN READING", [
         ("ammo_detector", "Read ammo from screen",

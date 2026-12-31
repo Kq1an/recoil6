@@ -529,6 +529,12 @@ class ReadyPage(QWidget):
         self.off_gun.setCheckable(True)
         self.off_gun.clicked.connect(self._toggle_off_gun)
         th.addWidget(self.off_gun)
+        self.extreme_gun = FlatButton("EXTREME RANGE", 14, 28)
+        self.extreme_gun.setCheckable(True)
+        self.extreme_gun.setToolTip("Opens PULL DOWN to 500% and END OF SPRAY to \u00b1400% for this gun only. "
+                                    "For stubborn guns; very high values yank the aim.")
+        self.extreme_gun.clicked.connect(self._toggle_extreme_gun)
+        th.addWidget(self.extreme_gun)
         th.addStretch(1)
         rv.addLayout(th)
         rv.addSpacing(10)
@@ -595,6 +601,22 @@ class ReadyPage(QWidget):
                 off.remove(w)
         a.changed()
 
+    def _toggle_extreme_gun(self):
+        a = self.app
+        w = a.picked_weapon(a.slot)
+        if not w:
+            return
+        ex = a.s.setdefault("extreme_tuning", {})
+        if not isinstance(ex, dict):
+            ex = {}
+            a.s["extreme_tuning"] = ex
+        if self.extreme_gun.isChecked():
+            ex[w] = True
+        else:
+            ex.pop(w, None)
+        a.changed()
+        self._sync()  # re-apply slider ranges for the new state
+
     def _test_mouse(self):
         """Prove the physical pointer moves: slide it 200 px right then 200 px left in small steps."""
         from PySide6.QtCore import QTimer
@@ -613,8 +635,9 @@ class ReadyPage(QWidget):
         """Sliders show the gun in hand."""
         a = self.app
         w = a.picked_weapon(a.slot)
-        # widen the gain / late-of-spray ranges when extreme_tuning is on
-        extreme = bool(a.s.get("extreme_tuning"))
+        # widen the gain / late-of-spray ranges when extreme_tuning is on FOR THIS GUN
+        ex_map = a.s.get("extreme_tuning") or {}
+        extreme = bool(w and isinstance(ex_map, dict) and ex_map.get(w))
         self.tune["gain"].set_range(0, 500 if extreme else 140, 5 if extreme else 3)
         self.tune["late"].set_range(-400 if extreme else -40, 400 if extreme else 40, 5 if extreme else 3)
         vals = {"gain": int(round(100 * a.gun_gain(w))) if w else 100,
@@ -635,6 +658,11 @@ class ReadyPage(QWidget):
         self.off_gun.setChecked(bool(w) and w in a.s.get("gun_off", []))
         self.off_gun.blockSignals(False)
         self.off_gun.update()
+        self.extreme_gun.setEnabled(bool(w))
+        self.extreme_gun.blockSignals(True)
+        self.extreme_gun.setChecked(extreme)
+        self.extreme_gun.blockSignals(False)
+        self.extreme_gun.update()
         z = a.gun_sight(w) if w else 1.0
         self.sight_note.setText(f"Sight: {sight_label(z).title()} - the counter moves the mouse {z:g}x as far."
                                 if z != 1 else "Sight: 1x.  Using a magnified scope?  Pick it on the LOADOUT screen.")

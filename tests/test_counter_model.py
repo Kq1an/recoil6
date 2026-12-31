@@ -102,6 +102,30 @@ def test_extreme_tuning_widens_gain_range():
             model.settings_path = orig
 
 
+def test_extreme_tuning_is_per_gun():
+    """Per-gun form: M4 extreme on, AK normal. M4's 3.0 survives; AK's 3.0 clamps to 1.4."""
+    import json, tempfile
+    from counter import model
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / "settings.json"
+        orig = model.settings_path
+        model.settings_path = lambda: p
+        try:
+            p.write_text(json.dumps({
+                "weapon_gain": {"M4": 3.0, "AK-12": 3.0},
+                "extreme_tuning": {"M4": True},
+                "strength_rev": 5,
+            }))
+            s = model.load_settings()
+            assert s["weapon_gain"].get("M4") == 3.0, s["weapon_gain"]
+            assert s["weapon_gain"].get("AK-12") == 1.4, s["weapon_gain"]
+            # extreme_tuning survives as a dict (not coerced back to a bool)
+            assert isinstance(s["extreme_tuning"], dict) and s["extreme_tuning"].get("M4") is True
+            assert "AK-12" not in s["extreme_tuning"]
+        finally:
+            model.settings_path = orig
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):

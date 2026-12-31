@@ -188,7 +188,7 @@ DEFAULTS = {
     "ads_only": True, "follow_slots": True, "lag_ms": 6, "auto_side": False, "weapon_gain": {}, "side_bias": {}, "beep": True,
     "late_gain": {}, "sight_pick": {}, "ads_zoom": {}, "overlay": False, "start_on": False, "force_mode": False,
     "side": "attack", "operator": None, "slot": "primary", "weapon_pick": {}, "attach_pick": {}, "use_anyway": [],
-    "gun_off": [], "extreme_tuning": False, "ammo_detector": False,
+    "gun_off": [], "extreme_tuning": {}, "ammo_detector": False,
     # Batch 1 behavior toggles (all opt-in)
     "ramp_up": False,             # first 3 shots: 60/80/95% of full pull, easing in so it feels less robotic
     "jitter": False,              # each shot ±4% deterministic jitter so it isn't a perfectly repeating pattern
@@ -228,24 +228,33 @@ def load_settings():
         s["strength"] = 100
     s["smoothness"] = max(0, min(100, int(s.get("smoothness", 50) or 0)))
     s["gun_off"] = [x for x in (s.get("gun_off") or []) if isinstance(x, str)]
-    # Extreme tuning (opt-in): lets gain and end-of-spray go up to 5x.  Normal range is the sensible default.
-    # If the user turns extreme OFF after setting a 300% value, we clamp back to the normal range instead of
-    # discarding the per-gun setting entirely.
-    extreme = bool(s.get("extreme_tuning"))
-    gain_hi = 5.0 if extreme else 1.4
-    late_hi = 4.0 if extreme else 0.4
-    def _clamp_map(m, lo, hi):
+    # Extreme tuning (opt-in, per-gun): lets gain / end-of-spray go up to 5x for guns the user has flipped on.
+    # Normal range is the sensible default.  Migrate the old single-bool setting: if it was on, every gun
+    # with a currently-stored out-of-normal-range value stays extreme; everything else starts off.
+    raw_extreme = s.get("extreme_tuning")
+    if isinstance(raw_extreme, bool):
+        if raw_extreme:
+            extreme = {k: True for k, v in (s.get("weapon_gain") or {}).items()
+                       if abs(float(v) - 1.0) > 0.4}  # anything outside the 0.0-1.4 normal band
+            extreme.update({k: True for k, v in (s.get("late_gain") or {}).items() if abs(float(v)) > 0.4})
+        else:
+            extreme = {}
+    else:
+        extreme = {str(k): True for k, v in (raw_extreme or {}).items() if v}
+    s["extreme_tuning"] = extreme
+    def _clamp_map(m, lo_normal, hi_normal, lo_extreme=None, hi_extreme=None):
         out = {}
         for k, v in (m or {}).items():
             try:
-                fv = max(lo, min(hi, float(v)))
-                out[k] = round(fv, 3)
+                lo = lo_extreme if (lo_extreme is not None and extreme.get(k)) else lo_normal
+                hi = hi_extreme if (hi_extreme is not None and extreme.get(k)) else hi_normal
+                out[k] = round(max(lo, min(hi, float(v))), 3)
             except Exception:
                 pass
         return out
-    s["weapon_gain"] = _clamp_map(s.get("weapon_gain"), 0.0, gain_hi)
+    s["weapon_gain"] = _clamp_map(s.get("weapon_gain"), 0.0, 1.4, 0.0, 5.0)
     s["side_bias"] = _clamp_map(s.get("side_bias"), -0.6, 0.6)
-    s["late_gain"] = _clamp_map(s.get("late_gain"), -late_hi, late_hi)
+    s["late_gain"] = _clamp_map(s.get("late_gain"), -0.4, 0.4, -4.0, 4.0)
     s["sight_pick"] = {k: float(v) for k, v in (s.get("sight_pick") or {}).items() if 1.0 < float(v) <= 12}
     if s.get("strength_rev") not in (3, 4, 5):  # 2026-12-17: the in-game scale now lives in the data (learned / model)
         s.update({"strength": 100, "strength_x": 0, "strength_rev": 5, "weapon_gain": {}, "side_bias": {}, "lag_ms": 6,
