@@ -1,4 +1,4 @@
-"""Only one R6 Counter may run.  A new start ends any copy that is still running (even one whose window is gone),
+"""Only one recoil6 may run.  A new start ends any copy that is still running (even one whose window is gone),
 so two counters can never fight over the mouse."""
 import ctypes
 import json

@@ -13,11 +13,21 @@ def base_dir() -> Path:
 
 def settings_path() -> Path:
     if getattr(sys, "frozen", False):                      # the packaged exe keeps its settings in %APPDATA%
-        import os
-        d = Path(os.environ.get("APPDATA") or Path.home()) / "R6Counter"
+        import os, shutil
+        appdata = Path(os.environ.get("APPDATA") or Path.home())
+        d = appdata / "recoil6"
         d.mkdir(parents=True, exist_ok=True)
+        # One-time migration from the old "R6Counter" folder so existing settings aren't lost on rename.
+        old = appdata / "R6Counter"
+        for name in ("settings.json", "counter.log"):
+            old_f, new_f = old / name, d / name
+            if old_f.exists() and not new_f.exists():
+                try:
+                    shutil.copy2(old_f, new_f)
+                except Exception:
+                    pass
         return d / "settings.json"
-    return Path(__file__).resolve().parent.parent / "R6Counter_settings.json"
+    return Path(__file__).resolve().parent.parent / "recoil6_settings.json"
 
 
 ASSETS = base_dir() / "counter" / "assets"
