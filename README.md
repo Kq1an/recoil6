@@ -1,15 +1,11 @@
+QUICK NOTE: I used Claude code to build majority of this, and certain recordings of the recoil are not perfect due to issues with how siege works. Point is, that I recorded the recoil pattern myself to the best I could, and gave the rest of the app to Claude Code to build on top of. Model used was Opus 4.7 at high effort incase you are wondering. If you don't have a microcontroller, this only works in shooting range, as siege only accepts inputs through a proper HID device. It's not my problem if you get banned, I mostly just put this here because I felt like it. 
+
 # R6 Counter
 
 A recoil-countering tool for Rainbow Six Siege that pairs a desktop app with a USB microcontroller.
 
-## Intent
 
-**This tool is fully intended for private matches or Shooting Range, and I do not endorse using it in
-public matches.** This is purely intended to show people how tools like this work, or just messing
-with friends, as the ban risk is minimal. This tool is not modifying or injecting code into the game
-files — it is sending inputs via a microcontroller, making it be in the same class of device as a XIM.
-
-## How it works (one paragraph)
+## How it works
 
 The app computes the per-shot counter-pull needed to zero a given gun's recoil, and streams those moves
 over USB serial to a small microcontroller. The microcontroller presents itself to Windows as a standard
@@ -19,7 +15,7 @@ no game file modification, no process injection — it's hardware input, same as
 ## Supported microcontrollers
 
 **This tool only works with a microcontroller.** Any board with a native-USB chip and CircuitPython
-support will work. Confirmed / known-good options:
+support will work. Working options:
 
 - Raspberry Pi Pico (RP2040) — ~$5 AUD
 - Raspberry Pi Pico 2 (RP2350) — ~$7 AUD
@@ -36,7 +32,7 @@ support will work. Confirmed / known-good options:
 2. Flash your microcontroller with CircuitPython + the firmware in `pico-firmware.zip` (also in
    Releases). Full install steps are inside the zip's README.
 3. Plug the microcontroller in. The app auto-detects it — the HID row on the READY page turns green.
-4. Open Siege, go to Shooting Range or a private match, fire. The counter does the rest.
+4. Open Siege, go to Shooting Range or a private match, or whatever you want
 
 ## Building from source
 
